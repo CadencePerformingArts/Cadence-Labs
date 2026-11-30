@@ -4130,83 +4130,6 @@
   "_seen": "2026-11-30"
  },
  {
-  "url": "https://www.dci.org/events/2026-summer-music-games-in-cincinnati/",
-  "name": "Summer Music Games in Cincinnati",
-  "location": "Mason, OH",
-  "date_display": "July 27, 2026",
-  "date": "2026-07-27",
-  "lineup": [
-   "Columbus Saints",
-   "Cincinnati Tradition",
-   "Colt Cadets",
-   "River City Rhythm",
-   "Seattle Cascades",
-   "Madison Scouts",
-   "The Cavaliers",
-   "Phantom Regiment",
-   "Santa Clara Vanguard"
-  ],
-  "schedule": [
-   [
-    "5:30 PM",
-    "Gates Open"
-   ],
-   [
-    "7:00 PM",
-    "Welcome"
-   ],
-   [
-    "7:15 PM",
-    "Columbus Saints"
-   ],
-   [
-    "7:32 PM",
-    "Cincinnati Tradition"
-   ],
-   [
-    "7:49 PM",
-    "Colt Cadets"
-   ],
-   [
-    "8:06 PM",
-    "River City Rhythm"
-   ],
-   [
-    "8:23 PM",
-    "Intermission"
-   ],
-   [
-    "8:43 PM",
-    "Seattle Cascades"
-   ],
-   [
-    "9:00 PM",
-    "Madison Scouts"
-   ],
-   [
-    "9:17 PM",
-    "The Cavaliers"
-   ],
-   [
-    "9:34 PM",
-    "Phantom Regiment"
-   ],
-   [
-    "9:51 PM",
-    "Santa Clara Vanguard"
-   ],
-   [
-    "10:08 PM",
-    "Encore - TBD"
-   ],
-   [
-    "10:16 PM",
-    "Scores Announced"
-   ]
-  ],
-  "_seen": "2026-11-30"
- },
- {
   "url": "https://www.dci.org/events/2026-brass-at-the-beach/",
   "name": "Brass at the Beach",
   "location": "Myrtle Beach, SC",
@@ -4406,84 +4329,6 @@
    ]
   ],
   "bag_policy": "Marshall Athletics enforces a Clear Bag Policy. More information can be found here .",
-  "_seen": "2026-11-30"
- },
- {
-  "url": "https://www.dci.org/events/2026-summer-music-games-of-southwest-virginia/",
-  "name": "Summer Music Games of Southwest Virginia",
-  "location": "Salem, VA",
-  "date_display": "July 29, 2026",
-  "date": "2026-07-29",
-  "lineup": [
-   "Carolina Gold",
-   "Heat Wave",
-   "Raiders",
-   "The Academy",
-   "Music City",
-   "Spirit of Atlanta",
-   "Crossmen",
-   "Blue Stars",
-   "Carolina Crown"
-  ],
-  "schedule": [
-   [
-    "5:00 PM",
-    "Gates Open"
-   ],
-   [
-    "7:00 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "7:10 PM",
-    "Carolina Gold"
-   ],
-   [
-    "7:22 PM",
-    "Heat Wave"
-   ],
-   [
-    "7:39 PM",
-    "Raiders"
-   ],
-   [
-    "7:56 PM",
-    "The Academy"
-   ],
-   [
-    "8:13 PM",
-    "Music City"
-   ],
-   [
-    "8:30 PM",
-    "Spirit of Atlanta"
-   ],
-   [
-    "8:47 PM",
-    "Intermission"
-   ],
-   [
-    "9:04 PM",
-    "Crossmen"
-   ],
-   [
-    "9:21 PM",
-    "Blue Stars"
-   ],
-   [
-    "9:38 PM",
-    "Carolina Crown"
-   ],
-   [
-    "9:55 PM",
-    "Encore - Carolina Crown - Fort Mill, SC"
-   ],
-   [
-    "10:03 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "Salem Stadium does have a Clear Bag Policy. More detailed information regarding bags and stadium policies can be found here . All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
   "_seen": "2026-11-30"
  },
  {
@@ -4943,6 +4788,84 @@
    ]
   ],
   "bag_policy": "There is no bag policy for this event.",
+  "_seen": "2026-11-30"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-big-sounds-in-motion/",
+  "name": "Big Sounds in Motion",
+  "location": "Downingtown, PA",
+  "date_display": "August 2, 2026",
+  "date": "2026-08-02",
+  "lineup": [
+   "Buccaneer Banner Brass",
+   "Buccaneers Alumni",
+   "Sonus Brass Theater",
+   "Hawthorne Caballeros",
+   "Reading Buccaneers",
+   "Pacific Crest",
+   "Colts",
+   "Carolina Crown",
+   "Boston Crusaders"
+  ],
+  "schedule": [
+   [
+    "4:45 PM",
+    "Gates Open"
+   ],
+   [
+    "5:45 PM",
+    "Welcome"
+   ],
+   [
+    "5:55 PM",
+    "Buccaneer Banner Brass"
+   ],
+   [
+    "6:07 PM",
+    "Buccaneers Alumni"
+   ],
+   [
+    "6:24 PM",
+    "Sonus Brass Theater"
+   ],
+   [
+    "6:36 PM",
+    "Hawthorne Caballeros"
+   ],
+   [
+    "6:53 PM",
+    "Reading Buccaneers"
+   ],
+   [
+    "7:10 PM",
+    "Intermission"
+   ],
+   [
+    "7:27 PM",
+    "Pacific Crest"
+   ],
+   [
+    "7:44 PM",
+    "Colts"
+   ],
+   [
+    "8:01 PM",
+    "Carolina Crown"
+   ],
+   [
+    "8:18 PM",
+    "Boston Crusaders"
+   ],
+   [
+    "8:35 PM",
+    "Encore - Reading Buccaneers - Reading, PA"
+   ],
+   [
+    "8:43 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "All bags may be subject to search upon entering the stadium.",
   "_seen": "2026-11-30"
  },
  {
