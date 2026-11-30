@@ -4130,6 +4130,83 @@
   "_seen": "2026-11-30"
  },
  {
+  "url": "https://www.dci.org/events/2026-summer-music-games-in-cincinnati/",
+  "name": "Summer Music Games in Cincinnati",
+  "location": "Mason, OH",
+  "date_display": "July 27, 2026",
+  "date": "2026-07-27",
+  "lineup": [
+   "Columbus Saints",
+   "Cincinnati Tradition",
+   "Colt Cadets",
+   "River City Rhythm",
+   "Seattle Cascades",
+   "Madison Scouts",
+   "The Cavaliers",
+   "Phantom Regiment",
+   "Santa Clara Vanguard"
+  ],
+  "schedule": [
+   [
+    "5:30 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome"
+   ],
+   [
+    "7:15 PM",
+    "Columbus Saints"
+   ],
+   [
+    "7:32 PM",
+    "Cincinnati Tradition"
+   ],
+   [
+    "7:49 PM",
+    "Colt Cadets"
+   ],
+   [
+    "8:06 PM",
+    "River City Rhythm"
+   ],
+   [
+    "8:23 PM",
+    "Intermission"
+   ],
+   [
+    "8:43 PM",
+    "Seattle Cascades"
+   ],
+   [
+    "9:00 PM",
+    "Madison Scouts"
+   ],
+   [
+    "9:17 PM",
+    "The Cavaliers"
+   ],
+   [
+    "9:34 PM",
+    "Phantom Regiment"
+   ],
+   [
+    "9:51 PM",
+    "Santa Clara Vanguard"
+   ],
+   [
+    "10:08 PM",
+    "Encore - TBD"
+   ],
+   [
+    "10:16 PM",
+    "Scores Announced"
+   ]
+  ],
+  "_seen": "2026-11-30"
+ },
+ {
   "url": "https://www.dci.org/events/2026-brass-at-the-beach/",
   "name": "Brass at the Beach",
   "location": "Myrtle Beach, SC",
@@ -4329,6 +4406,84 @@
    ]
   ],
   "bag_policy": "Marshall Athletics enforces a Clear Bag Policy. More information can be found here .",
+  "_seen": "2026-11-30"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-summer-music-games-of-southwest-virginia/",
+  "name": "Summer Music Games of Southwest Virginia",
+  "location": "Salem, VA",
+  "date_display": "July 29, 2026",
+  "date": "2026-07-29",
+  "lineup": [
+   "Carolina Gold",
+   "Heat Wave",
+   "Raiders",
+   "The Academy",
+   "Music City",
+   "Spirit of Atlanta",
+   "Crossmen",
+   "Blue Stars",
+   "Carolina Crown"
+  ],
+  "schedule": [
+   [
+    "5:00 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:10 PM",
+    "Carolina Gold"
+   ],
+   [
+    "7:22 PM",
+    "Heat Wave"
+   ],
+   [
+    "7:39 PM",
+    "Raiders"
+   ],
+   [
+    "7:56 PM",
+    "The Academy"
+   ],
+   [
+    "8:13 PM",
+    "Music City"
+   ],
+   [
+    "8:30 PM",
+    "Spirit of Atlanta"
+   ],
+   [
+    "8:47 PM",
+    "Intermission"
+   ],
+   [
+    "9:04 PM",
+    "Crossmen"
+   ],
+   [
+    "9:21 PM",
+    "Blue Stars"
+   ],
+   [
+    "9:38 PM",
+    "Carolina Crown"
+   ],
+   [
+    "9:55 PM",
+    "Encore - Carolina Crown - Fort Mill, SC"
+   ],
+   [
+    "10:03 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "Salem Stadium does have a Clear Bag Policy. More detailed information regarding bags and stadium policies can be found here . All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
   "_seen": "2026-11-30"
  },
  {
@@ -4944,95 +5099,6 @@
   "_seen": "2026-11-30"
  },
  {
-  "url": "https://www.dci.org/events/2026-dci-open-class-world-championship-prelims/",
-  "name": "DCI Open Class World Championship Prelims",
-  "location": "Dayton, OH",
-  "date_display": "August 3, 2026",
-  "date": "2026-08-03",
-  "lineup": [
-   "Eclipse",
-   "Blue Devils B",
-   "Heat Wave",
-   "Les Stentors",
-   "7th Regiment",
-   "Raiders",
-   "Colt Cadets",
-   "Columbians",
-   "Memphis Blues",
-   "River City Rhythm",
-   "The Battalion",
-   "Gold"
-  ],
-  "schedule": [
-   [
-    "5:00 PM",
-    "Gates Open"
-   ],
-   [
-    "6:00 PM",
-    "Welcome"
-   ],
-   [
-    "6:10 PM",
-    "Eclipse"
-   ],
-   [
-    "6:27 PM",
-    "Blue Devils B"
-   ],
-   [
-    "6:44 PM",
-    "Heat Wave"
-   ],
-   [
-    "7:01 PM",
-    "Les Stentors"
-   ],
-   [
-    "7:18 PM",
-    "7th Regiment"
-   ],
-   [
-    "7:35 PM",
-    "Raiders"
-   ],
-   [
-    "7:52 PM",
-    "Intermission"
-   ],
-   [
-    "8:09 PM",
-    "Colt Cadets"
-   ],
-   [
-    "8:26 PM",
-    "Columbians"
-   ],
-   [
-    "8:43 PM",
-    "Memphis Blues"
-   ],
-   [
-    "9:00 PM",
-    "River City Rhythm"
-   ],
-   [
-    "9:17 PM",
-    "The Battalion"
-   ],
-   [
-    "9:34 PM",
-    "Gold"
-   ],
-   [
-    "9:59 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "There is no bag policy for this event. Pet/Animal Policy: Welcome Stadium enforces a strict no pet policy, with the exception of service animals.",
-  "_seen": "2026-11-30"
- },
- {
   "url": "https://www.dci.org/events/2026-innovations-in-brass/",
   "name": "Innovations In Brass",
   "location": "Akron, OH",
@@ -5143,100 +5209,6 @@
    ]
   ],
   "bag_policy": "There will be a clear bag policy in effect. More information can be found here .",
-  "_seen": "2026-11-30"
- },
- {
-  "url": "https://www.dci.org/events/2026-dci-open-class-world-championship-finals/",
-  "name": "DCI Open Class World Championship Finals",
-  "location": "Dayton, OH",
-  "date_display": "August 4, 2026",
-  "date": "2026-08-04",
-  "lineup": [
-   "Mercedes Marching Band",
-   "Heat Wave",
-   "Eclipse",
-   "Les Stentors",
-   "7th Regiment",
-   "Raiders",
-   "Colt Cadets",
-   "Columbians",
-   "River City Rhythm",
-   "Memphis Blues",
-   "Blue Devils B",
-   "Gold",
-   "The Battalion"
-  ],
-  "schedule": [
-   [
-    "5:00 PM",
-    "Gates Open"
-   ],
-   [
-    "6:00 PM",
-    "Welcome"
-   ],
-   [
-    "6:10 PM",
-    "Mercedes Marching Band"
-   ],
-   [
-    "6:27 PM",
-    "Heat Wave"
-   ],
-   [
-    "6:44 PM",
-    "Eclipse"
-   ],
-   [
-    "7:01 PM",
-    "Les Stentors"
-   ],
-   [
-    "7:18 PM",
-    "7th Regiment"
-   ],
-   [
-    "7:35 PM",
-    "Raiders"
-   ],
-   [
-    "7:52 PM",
-    "Intermission"
-   ],
-   [
-    "8:09 PM",
-    "Colt Cadets"
-   ],
-   [
-    "8:26 PM",
-    "Columbians"
-   ],
-   [
-    "8:43 PM",
-    "River City Rhythm"
-   ],
-   [
-    "9:00 PM",
-    "Memphis Blues"
-   ],
-   [
-    "9:17 PM",
-    "Blue Devils B"
-   ],
-   [
-    "9:34 PM",
-    "Gold"
-   ],
-   [
-    "9:51 PM",
-    "The Battalion"
-   ],
-   [
-    "10:16 PM",
-    "Retreat"
-   ]
-  ],
-  "bag_policy": "There is no bag policy for this event. Pet/Animal Policy: Welcome Stadium enforces a strict no pet policy, with the exception of service animals.",
   "_seen": "2026-11-30"
  },
  {
