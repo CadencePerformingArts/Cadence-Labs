@@ -2983,6 +2983,41 @@
   "_seen": "2026-12-04"
  },
  {
+  "url": "https://www.dci.org/events/2026-raiders-tour-send-off/",
+  "name": "Raiders Tour Send-Off",
+  "location": "Aston Township, PA",
+  "date_display": "July 19, 2026",
+  "date": "2026-07-19",
+  "lineup": [
+   "Les Stentors",
+   "Raiders",
+   "Joint Performance"
+  ],
+  "schedule": [
+   [
+    "3:30 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:15 PM",
+    "Les Stentors"
+   ],
+   [
+    "8:00 PM",
+    "Raiders"
+   ],
+   [
+    "8:45 PM",
+    "Joint Performance"
+   ]
+  ],
+  "_seen": "2026-12-04"
+ },
+ {
   "url": "https://www.dci.org/events/2026-dci-mckinney/",
   "name": "DCI McKinney",
   "location": "McKinney, TX",
@@ -3164,6 +3199,79 @@
    ]
   ],
   "bag_policy": "M.M. Roberts Stadium does have a Clear Bag Policy. More detailed information regarding bags and stadium policies can be found here . All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
+  "_seen": "2026-12-04"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-drums-on-the-ohio/",
+  "name": "Drums on the Ohio",
+  "location": "Evansville, IN",
+  "date_display": "July 22, 2026",
+  "date": "2026-07-22",
+  "lineup": [
+   "Gold",
+   "The Battalion",
+   "Genesis",
+   "Seattle Cascades",
+   "Pacific Crest",
+   "Colts",
+   "Phantom Regiment",
+   "Santa Clara Vanguard"
+  ],
+  "schedule": [
+   [
+    "6:00 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:10 PM",
+    "Gold"
+   ],
+   [
+    "7:27 PM",
+    "The Battalion"
+   ],
+   [
+    "7:44 PM",
+    "Genesis"
+   ],
+   [
+    "8:01 PM",
+    "Seattle Cascades"
+   ],
+   [
+    "8:18 PM",
+    "Pacific Crest"
+   ],
+   [
+    "8:35 PM",
+    "Intermission"
+   ],
+   [
+    "9:05 PM",
+    "Colts"
+   ],
+   [
+    "9:22 PM",
+    "Phantom Regiment"
+   ],
+   [
+    "9:39 PM",
+    "Santa Clara Vanguard"
+   ],
+   [
+    "9:56 PM",
+    "Encore - Phantom Regiment - Rockford, IL"
+   ],
+   [
+    "10:04 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "There is no bag policy for this event. However, to ensure security and efficiency, all attendees are encouraged to keep personal items to a minimum.",
   "_seen": "2026-12-04"
  },
  {
@@ -3862,6 +3970,56 @@
     "Scores Announced"
    ]
   ],
+  "_seen": "2026-12-04"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-dci-in-motion/",
+  "name": "DCI in Motion",
+  "location": "Norton, OH",
+  "date_display": "July 26, 2026",
+  "date": "2026-07-26",
+  "lineup": [
+   "Les Stentors",
+   "7th Regiment",
+   "Gold",
+   "Cincinnati Tradition",
+   "Rogues Hollow Regiment"
+  ],
+  "schedule": [
+   [
+    "6:00 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:10 PM",
+    "Les Stentors"
+   ],
+   [
+    "7:27 PM",
+    "7th Regiment"
+   ],
+   [
+    "7:44 PM",
+    "Gold"
+   ],
+   [
+    "8:01 PM",
+    "Cincinnati Tradition"
+   ],
+   [
+    "8:18 PM",
+    "Rogues Hollow Regiment"
+   ],
+   [
+    "8:43 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "There is no bag policy for this event.",
   "_seen": "2026-12-04"
  },
  {
