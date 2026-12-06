@@ -1834,98 +1834,6 @@
   "_seen": "2026-12-06"
  },
  {
-  "url": "https://www.dci.org/events/2026-drum-corps-at-the-rose-bowl/",
-  "name": "Drum Corps at the Rose Bowl",
-  "location": "Pasadena, CA",
-  "date_display": "July 11, 2026",
-  "date": "2026-07-11",
-  "lineup": [
-   "Sacramento Freelancers",
-   "Blue Devils C",
-   "Golden Empire",
-   "Impulse",
-   "Blue Devils B",
-   "Gold",
-   "Seattle Cascades",
-   "The Academy",
-   "Pacific Crest",
-   "Bluecoats",
-   "Blue Devils",
-   "Santa Clara Vanguard"
-  ],
-  "schedule": [
-   [
-    "4:15 PM",
-    "Gates Open"
-   ],
-   [
-    "5:25 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "5:35 PM",
-    "Sacramento Freelancers"
-   ],
-   [
-    "5:50 PM",
-    "Blue Devils C"
-   ],
-   [
-    "6:05 PM",
-    "Golden Empire"
-   ],
-   [
-    "6:20 PM",
-    "Impulse"
-   ],
-   [
-    "6:35 PM",
-    "Blue Devils B"
-   ],
-   [
-    "6:50 PM",
-    "Gold"
-   ],
-   [
-    "7:05 PM",
-    "Intermission"
-   ],
-   [
-    "7:50 PM",
-    "Seattle Cascades"
-   ],
-   [
-    "8:08 PM",
-    "The Academy"
-   ],
-   [
-    "8:26 PM",
-    "Pacific Crest"
-   ],
-   [
-    "8:44 PM",
-    "Bluecoats"
-   ],
-   [
-    "9:02 PM",
-    "Blue Devils"
-   ],
-   [
-    "9:20 PM",
-    "Santa Clara Vanguard"
-   ],
-   [
-    "9:38 PM",
-    "Encore - Pacific Crest - City of Industry, CA"
-   ],
-   [
-    "9:45 PM",
-    "Scores Announced"
-   ]
-  ],
-  "_seen": "2026-12-06"
- },
- {
   "url": "https://www.dci.org/events/2026-the-whitewater-classic/",
   "name": "The Whitewater Classic",
   "location": "Whitewater, WI",
@@ -2276,6 +2184,74 @@
    ]
   ],
   "bag_policy": "Broken Arrow Memorial Stadium has a clear bag policy, more information can be found here . All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
+  "_seen": "2026-12-06"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-dci-hutchinson/",
+  "name": "DCI Hutchinson",
+  "location": "Hutchinson, KS",
+  "date_display": "July 14, 2026",
+  "date": "2026-07-14",
+  "lineup": [
+   "Sky Ryders",
+   "Spartans",
+   "Music City",
+   "Madison Scouts",
+   "Troopers",
+   "Blue Knights",
+   "Blue Stars"
+  ],
+  "schedule": [
+   [
+    "7:00 PM",
+    "Gates Open"
+   ],
+   [
+    "8:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "8:10 PM",
+    "Sky Ryders"
+   ],
+   [
+    "8:22 PM",
+    "Spartans"
+   ],
+   [
+    "8:39 PM",
+    "Music City"
+   ],
+   [
+    "8:56 PM",
+    "Madison Scouts"
+   ],
+   [
+    "9:13 PM",
+    "Intermission"
+   ],
+   [
+    "9:30 PM",
+    "Troopers"
+   ],
+   [
+    "9:47 PM",
+    "Blue Knights"
+   ],
+   [
+    "10:04 PM",
+    "Blue Stars"
+   ],
+   [
+    "10:21 PM",
+    "Encore - Blue Knights - Denver, CO"
+   ],
+   [
+    "10:29 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "There is no bag policy for this event.",
   "_seen": "2026-12-06"
  },
  {
