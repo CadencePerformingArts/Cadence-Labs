@@ -2401,76 +2401,6 @@
   "_seen": "2026-12-12"
  },
  {
-  "url": "https://www.dci.org/events/2026-dci-central-texas/",
-  "name": "DCI Central Texas",
-  "location": "Killeen, TX",
-  "date_display": "July 16, 2026",
-  "date": "2026-07-16",
-  "lineup": [
-   "Sky Ryders",
-   "Arsenal",
-   "Gold",
-   "Genesis",
-   "Music City",
-   "Pacific Crest",
-   "Madison Scouts",
-   "Colts",
-   "Blue Knights"
-  ],
-  "schedule": [
-   [
-    "7:00 PM",
-    "Gates Open"
-   ],
-   [
-    "8:20 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "8:30 PM",
-    "Sky Ryders"
-   ],
-   [
-    "8:42 PM",
-    "Arsenal"
-   ],
-   [
-    "8:59 PM",
-    "Gold"
-   ],
-   [
-    "9:16 PM",
-    "Genesis"
-   ],
-   [
-    "9:33 PM",
-    "Music City"
-   ],
-   [
-    "9:50 PM",
-    "Pacific Crest"
-   ],
-   [
-    "10:07 PM",
-    "Madison Scouts"
-   ],
-   [
-    "10:24 PM",
-    "Colts"
-   ],
-   [
-    "10:41 PM",
-    "Blue Knights"
-   ],
-   [
-    "11:06 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "Leo Buckley Stadium does have a Clear Bag Policy and Security Screening. More detailed information can be found here . All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
-  "_seen": "2026-12-12"
- },
- {
   "url": "https://www.dci.org/events/2026-dci-denton/",
   "name": "DCI Denton",
   "location": "Denton, TX",
@@ -3080,66 +3010,6 @@
    ]
   ],
   "bag_policy": "There is a clear bag policy in effect for this event. More information can be found here .",
-  "_seen": "2026-12-12"
- },
- {
-  "url": "https://www.dci.org/events/2026-dci-st-louis/",
-  "name": "DCI St. Louis",
-  "location": "Belleville, IL",
-  "date_display": "July 21, 2026",
-  "date": "2026-07-21",
-  "lineup": [
-   "Gold",
-   "The Battalion",
-   "Seattle Cascades",
-   "Music City",
-   "Madison Scouts",
-   "The Cavaliers",
-   "Santa Clara Vanguard"
-  ],
-  "schedule": [
-   [
-    "7:00 PM",
-    "Gates Open"
-   ],
-   [
-    "8:00 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "8:10 PM",
-    "Gold"
-   ],
-   [
-    "8:27 PM",
-    "The Battalion"
-   ],
-   [
-    "8:44 PM",
-    "Seattle Cascades"
-   ],
-   [
-    "9:01 PM",
-    "Music City"
-   ],
-   [
-    "9:18 PM",
-    "Madison Scouts"
-   ],
-   [
-    "9:35 PM",
-    "The Cavaliers"
-   ],
-   [
-    "9:52 PM",
-    "Santa Clara Vanguard"
-   ],
-   [
-    "10:17 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "Bob Goalby Field does not have a Bag Policy. All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
   "_seen": "2026-12-12"
  },
  {
@@ -5021,6 +4891,81 @@
    ]
   ],
   "bag_policy": "All bags may be subject to search upon entering the stadium.",
+  "_seen": "2026-12-12"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-dci-kentucky/",
+  "name": "DCI Kentucky",
+  "location": "Lexington, KY",
+  "date_display": "August 3, 2026",
+  "date": "2026-08-03",
+  "lineup": [
+   "Hurricanes",
+   "Atlanta CV",
+   "Bushwackers",
+   "Spartans",
+   "Spirit of Atlanta",
+   "Troopers",
+   "Blue Knights",
+   "Blue Stars",
+   "The Cavaliers",
+   "Phantom Regiment"
+  ],
+  "schedule": [
+   [
+    "6:30 PM",
+    "Gates Open"
+   ],
+   [
+    "7:30 PM",
+    "Welcome"
+   ],
+   [
+    "7:40 PM",
+    "Hurricanes"
+   ],
+   [
+    "7:57 PM",
+    "Atlanta CV"
+   ],
+   [
+    "8:14 PM",
+    "Bushwackers"
+   ],
+   [
+    "8:31 PM",
+    "Spartans"
+   ],
+   [
+    "8:48 PM",
+    "Spirit of Atlanta"
+   ],
+   [
+    "9:05 PM",
+    "Troopers"
+   ],
+   [
+    "9:22 PM",
+    "Blue Knights"
+   ],
+   [
+    "9:39 PM",
+    "Blue Stars"
+   ],
+   [
+    "9:56 PM",
+    "The Cavaliers"
+   ],
+   [
+    "10:13 PM",
+    "Phantom Regiment"
+   ],
+   [
+    "10:38 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "There is no bag policy for this event.",
   "_seen": "2026-12-12"
  },
  {
