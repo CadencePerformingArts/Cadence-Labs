@@ -202,6 +202,82 @@
   "_seen": "2026-12-13"
  },
  {
+  "url": "https://www.dci.org/events/2026-drums-along-the-rockies/",
+  "name": "Drums Along the Rockies",
+  "location": "Fort Collins, CO",
+  "date_display": "June 27, 2026",
+  "date": "2026-06-27",
+  "lineup": [
+   "Rocky Mountain Brassworks",
+   "BKXperience",
+   "Troopers Legacy Corps",
+   "Genesis",
+   "Troopers",
+   "Phantom Regiment",
+   "Blue Devils",
+   "Blue Knights"
+  ],
+  "schedule": [
+   [
+    "6:00 PM",
+    "Gates Open"
+   ],
+   [
+    "7:15 PM",
+    "Rocky Mountain Brassworks"
+   ],
+   [
+    "7:25 PM",
+    "BKXperience"
+   ],
+   [
+    "7:35 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:40 PM",
+    "Blue Knights Awards Presentation"
+   ],
+   [
+    "7:45 PM",
+    "Troopers Legacy Corps"
+   ],
+   [
+    "8:03 PM",
+    "Genesis"
+   ],
+   [
+    "8:21 PM",
+    "Troopers"
+   ],
+   [
+    "8:39 PM",
+    "Intermission"
+   ],
+   [
+    "9:00 PM",
+    "Phantom Regiment"
+   ],
+   [
+    "9:18 PM",
+    "Blue Devils"
+   ],
+   [
+    "9:36 PM",
+    "Blue Knights"
+   ],
+   [
+    "9:54 PM",
+    "Encore - Blue Knights - Denver, CO"
+   ],
+   [
+    "10:01 PM",
+    "Scores Announced"
+   ]
+  ],
+  "_seen": "2026-12-13"
+ },
+ {
   "url": "https://www.dci.org/events/2026-corps-encore/",
   "name": "Corps Encore",
   "location": "Ogden, UT",
@@ -915,89 +991,6 @@
    ]
   ],
   "bag_policy": "Stanford Stadium will have a clear bag policy in effect for this event, restricting the size and style of bags that will be permitted within the venue. See more details about the clear bag policy on the Stanford website . For more information, visit this page .",
-  "_seen": "2026-12-13"
- },
- {
-  "url": "https://www.dci.org/events/2026-river-city-rhapsody/",
-  "name": "River City Rhapsody",
-  "location": "La Crosse, WI",
-  "date_display": "July 5, 2026",
-  "date": "2026-07-05",
-  "lineup": [
-   "Blue Saints",
-   "Sound of Sun Prairie",
-   "Govenaires",
-   "River City Rhythm",
-   "Madison Scouts",
-   "Colts",
-   "Troopers",
-   "The Cavaliers",
-   "Phantom Regiment",
-   "Blue Stars"
-  ],
-  "schedule": [
-   [
-    "5:30 PM",
-    "Gates Open"
-   ],
-   [
-    "7:00 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "7:10 PM",
-    "Blue Saints"
-   ],
-   [
-    "7:20 PM",
-    "Sound of Sun Prairie"
-   ],
-   [
-    "7:32 PM",
-    "Govenaires"
-   ],
-   [
-    "7:49 PM",
-    "River City Rhythm"
-   ],
-   [
-    "8:06 PM",
-    "Madison Scouts"
-   ],
-   [
-    "8:23 PM",
-    "Colts"
-   ],
-   [
-    "8:40 PM",
-    "Intermission"
-   ],
-   [
-    "9:00 PM",
-    "Troopers"
-   ],
-   [
-    "9:17 PM",
-    "The Cavaliers"
-   ],
-   [
-    "9:34 PM",
-    "Phantom Regiment"
-   ],
-   [
-    "9:51 PM",
-    "Blue Stars"
-   ],
-   [
-    "10:08 PM",
-    "Encore - Blue Stars - La Crosse, WI"
-   ],
-   [
-    "10:16 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "No bag policy is enforced for this event. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
   "_seen": "2026-12-13"
  },
  {
@@ -1755,98 +1748,6 @@
    ]
   ],
   "bag_policy": "For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
-  "_seen": "2026-12-13"
- },
- {
-  "url": "https://www.dci.org/events/2026-drum-corps-at-the-rose-bowl/",
-  "name": "Drum Corps at the Rose Bowl",
-  "location": "Pasadena, CA",
-  "date_display": "July 11, 2026",
-  "date": "2026-07-11",
-  "lineup": [
-   "Sacramento Freelancers",
-   "Blue Devils C",
-   "Golden Empire",
-   "Impulse",
-   "Blue Devils B",
-   "Gold",
-   "Seattle Cascades",
-   "The Academy",
-   "Pacific Crest",
-   "Bluecoats",
-   "Blue Devils",
-   "Santa Clara Vanguard"
-  ],
-  "schedule": [
-   [
-    "4:15 PM",
-    "Gates Open"
-   ],
-   [
-    "5:25 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "5:35 PM",
-    "Sacramento Freelancers"
-   ],
-   [
-    "5:50 PM",
-    "Blue Devils C"
-   ],
-   [
-    "6:05 PM",
-    "Golden Empire"
-   ],
-   [
-    "6:20 PM",
-    "Impulse"
-   ],
-   [
-    "6:35 PM",
-    "Blue Devils B"
-   ],
-   [
-    "6:50 PM",
-    "Gold"
-   ],
-   [
-    "7:05 PM",
-    "Intermission"
-   ],
-   [
-    "7:50 PM",
-    "Seattle Cascades"
-   ],
-   [
-    "8:08 PM",
-    "The Academy"
-   ],
-   [
-    "8:26 PM",
-    "Pacific Crest"
-   ],
-   [
-    "8:44 PM",
-    "Bluecoats"
-   ],
-   [
-    "9:02 PM",
-    "Blue Devils"
-   ],
-   [
-    "9:20 PM",
-    "Santa Clara Vanguard"
-   ],
-   [
-    "9:38 PM",
-    "Encore - Pacific Crest - City of Industry, CA"
-   ],
-   [
-    "9:45 PM",
-    "Scores Announced"
-   ]
-  ],
   "_seen": "2026-12-13"
  },
  {
