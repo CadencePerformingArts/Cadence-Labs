@@ -278,63 +278,6 @@
   "_seen": "2026-12-14"
  },
  {
-  "url": "https://www.dci.org/events/2026-corps-encore/",
-  "name": "Corps Encore",
-  "location": "Ogden, UT",
-  "date_display": "June 28, 2026",
-  "date": "2026-06-28",
-  "lineup": [
-   "Crosstown Big Band",
-   "Genesis",
-   "Troopers",
-   "Blue Devils",
-   "Blue Knights"
-  ],
-  "schedule": [
-   [
-    "6:30 PM",
-    "Gates Open"
-   ],
-   [
-    "7:30 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "7:35 PM",
-    "Crosstown Big Band"
-   ],
-   [
-    "8:00 PM",
-    "Genesis"
-   ],
-   [
-    "8:23 PM",
-    "Troopers"
-   ],
-   [
-    "8:46 PM",
-    "Intermission"
-   ],
-   [
-    "9:00 PM",
-    "Blue Devils"
-   ],
-   [
-    "9:23 PM",
-    "Blue Knights"
-   ],
-   [
-    "9:41 PM",
-    "Encore - Blue Knights - Denver, CO"
-   ],
-   [
-    "9:48 PM",
-    "Scores Announced"
-   ]
-  ],
-  "_seen": "2026-12-14"
- },
- {
   "url": "https://www.dci.org/events/2026-drums-along-the-columbia/",
   "name": "Drums Along the Columbia",
   "location": "Kennewick, WA",
@@ -1450,84 +1393,6 @@
    ]
   ],
   "bag_policy": "There is no bag policy for this event.",
-  "_seen": "2026-12-14"
- },
- {
-  "url": "https://www.dci.org/events/2026-cavalcade-of-brass/",
-  "name": "Cavalcade of Brass",
-  "location": "Lisle, IL",
-  "date_display": "July 10, 2026",
-  "date": "2026-07-10",
-  "lineup": [
-   "Rosemont King Cobras",
-   "Sound of Sun Prairie",
-   "Northern Lights",
-   "Eclipse",
-   "Spartans",
-   "Crossmen",
-   "Troopers",
-   "Phantom Regiment",
-   "The Cavaliers"
-  ],
-  "schedule": [
-   [
-    "6:30 PM",
-    "Gates Open"
-   ],
-   [
-    "7:30 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "7:40 PM",
-    "Rosemont King Cobras"
-   ],
-   [
-    "7:50 PM",
-    "Sound of Sun Prairie"
-   ],
-   [
-    "8:00 PM",
-    "Northern Lights"
-   ],
-   [
-    "8:12 PM",
-    "Eclipse"
-   ],
-   [
-    "8:29 PM",
-    "Spartans"
-   ],
-   [
-    "8:46 PM",
-    "Crossmen"
-   ],
-   [
-    "9:03 PM",
-    "Intermission"
-   ],
-   [
-    "9:20 PM",
-    "Troopers"
-   ],
-   [
-    "9:37 PM",
-    "Phantom Regiment"
-   ],
-   [
-    "9:54 PM",
-    "The Cavaliers"
-   ],
-   [
-    "10:11 PM",
-    "Encore - The Cavaliers - Rosemont, IL"
-   ],
-   [
-    "10:19 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "Spectators are welcome to bring one bag into the Sports Complex provided the bag is softsided and its dimensions do not exceed 12 inches by 12 inches by 8 inches. The Sports Complex and its staff reserves the right to inspect bags brought into The Sports Complex.",
   "_seen": "2026-12-14"
  },
  {
@@ -2980,6 +2845,41 @@
    ]
   ],
   "bag_policy": "Pennington Field does have a Clear Bag Policy. More detailed information can be found here . All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
+  "_seen": "2026-12-14"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-raiders-tour-send-off/",
+  "name": "Raiders Tour Send-Off",
+  "location": "Aston Township, PA",
+  "date_display": "July 19, 2026",
+  "date": "2026-07-19",
+  "lineup": [
+   "Les Stentors",
+   "Raiders",
+   "Joint Performance"
+  ],
+  "schedule": [
+   [
+    "3:30 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:15 PM",
+    "Les Stentors"
+   ],
+   [
+    "8:00 PM",
+    "Raiders"
+   ],
+   [
+    "8:45 PM",
+    "Joint Performance"
+   ]
+  ],
   "_seen": "2026-12-14"
  },
  {
