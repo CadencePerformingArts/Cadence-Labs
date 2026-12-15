@@ -583,56 +583,6 @@
   "_seen": "2026-12-15"
  },
  {
-  "url": "https://www.dci.org/events/2026-midcal-showcase/",
-  "name": "MidCal Showcase",
-  "location": "Camarillo, CA",
-  "date_display": "July 2, 2026",
-  "date": "2026-07-02",
-  "lineup": [
-   "Golden Empire",
-   "The Academy",
-   "Pacific Crest",
-   "Bluecoats",
-   "Blue Devils",
-   "Event Concludes"
-  ],
-  "schedule": [
-   [
-    "7:00 PM",
-    "Gates Open"
-   ],
-   [
-    "7:50 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "8:00 PM",
-    "Golden Empire"
-   ],
-   [
-    "8:25 PM",
-    "The Academy"
-   ],
-   [
-    "8:50 PM",
-    "Pacific Crest"
-   ],
-   [
-    "9:15 PM",
-    "Bluecoats"
-   ],
-   [
-    "9:40 PM",
-    "Blue Devils"
-   ],
-   [
-    "10:00 PM",
-    "Event Concludes"
-   ]
-  ],
-  "_seen": "2026-12-15"
- },
- {
   "url": "https://www.dci.org/events/2026-preview-of-champions/",
   "name": "Preview of Champions",
   "location": "Nashua, NH",
@@ -732,79 +682,6 @@
    ]
   ],
   "bag_policy": "There is no enforced bag policy for this event. For security and efficiency, all attendees are encouraged to keep all personal items to a minimum.",
-  "_seen": "2026-12-15"
- },
- {
-  "url": "https://www.dci.org/events/2026-dci-capital-classic/",
-  "name": "DCI Capital Classic",
-  "location": "Sacramento, CA",
-  "date_display": "July 3, 2026",
-  "date": "2026-07-03",
-  "lineup": [
-   "Sparta Ignite",
-   "Golden Empire",
-   "Impulse",
-   "Gold",
-   "Mandarins Alumni Corps",
-   "Seattle Cascades",
-   "The Academy",
-   "Santa Clara Vanguard",
-   "Bluecoats"
-  ],
-  "schedule": [
-   [
-    "4:00 PM",
-    "Gates Open"
-   ],
-   [
-    "6:30 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "6:40 PM",
-    "Sparta Ignite"
-   ],
-   [
-    "6:52 PM",
-    "Golden Empire"
-   ],
-   [
-    "7:07 PM",
-    "Impulse"
-   ],
-   [
-    "7:22 PM",
-    "Gold"
-   ],
-   [
-    "7:37 PM",
-    "Mandarins Alumni Corps"
-   ],
-   [
-    "7:52 PM",
-    "Intermission"
-   ],
-   [
-    "8:22 PM",
-    "Seattle Cascades"
-   ],
-   [
-    "8:40 PM",
-    "The Academy"
-   ],
-   [
-    "8:58 PM",
-    "Santa Clara Vanguard"
-   ],
-   [
-    "9:16 PM",
-    "Bluecoats"
-   ],
-   [
-    "9:41 PM",
-    "Scores Announced"
-   ]
-  ],
   "_seen": "2026-12-15"
  },
  {
@@ -1600,90 +1477,6 @@
     "Scores Announced"
    ]
   ],
-  "_seen": "2026-12-15"
- },
- {
-  "url": "https://www.dci.org/events/2026-western-corps-connection/",
-  "name": "Western Corps Connection",
-  "location": "Walnut, CA",
-  "date_display": "July 10, 2026",
-  "date": "2026-07-10",
-  "lineup": [
-   "Blue Devils B",
-   "Blue Devils C",
-   "Golden Empire",
-   "Gold",
-   "Impulse",
-   "Seattle Cascades",
-   "The Academy",
-   "Pacific Crest",
-   "Bluecoats",
-   "Santa Clara Vanguard",
-   "Blue Devils"
-  ],
-  "schedule": [
-   [
-    "4:45 PM",
-    "Gates Open"
-   ],
-   [
-    "5:45 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "6:00 PM",
-    "Blue Devils B"
-   ],
-   [
-    "6:15 PM",
-    "Blue Devils C"
-   ],
-   [
-    "6:30 PM",
-    "Golden Empire"
-   ],
-   [
-    "6:45 PM",
-    "Gold"
-   ],
-   [
-    "7:00 PM",
-    "Impulse"
-   ],
-   [
-    "7:15 PM",
-    "Intermission"
-   ],
-   [
-    "8:00 PM",
-    "Seattle Cascades"
-   ],
-   [
-    "8:17 PM",
-    "The Academy"
-   ],
-   [
-    "8:34 PM",
-    "Pacific Crest"
-   ],
-   [
-    "8:51 PM",
-    "Bluecoats"
-   ],
-   [
-    "9:08 PM",
-    "Santa Clara Vanguard"
-   ],
-   [
-    "9:25 PM",
-    "Blue Devils"
-   ],
-   [
-    "9:50 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "To ensure security and efficiency, all attendees are encouraged to keep all items to a minimum. More information on Hilmer Lodge Stadium’s bag policy can be found here .",
   "_seen": "2026-12-15"
  },
  {
@@ -3538,6 +3331,88 @@
    ],
    [
     "9:05 PM",
+    "Scores Announced"
+   ]
+  ],
+  "_seen": "2026-12-15"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-drums-on-parade/",
+  "name": "Drums on Parade",
+  "location": "Madison, WI",
+  "date_display": "July 24, 2026",
+  "date": "2026-07-24",
+  "lineup": [
+   "Green Beret Marching Band",
+   "Govenaires",
+   "Colt Cadets",
+   "Genesis",
+   "Seattle Cascades",
+   "Pacific Crest",
+   "The Cavaliers",
+   "Phantom Regiment",
+   "Santa Clara Vanguard",
+   "Madison Scouts"
+  ],
+  "schedule": [
+   [
+    "5:45 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:10 PM",
+    "Green Beret Marching Band"
+   ],
+   [
+    "7:22 PM",
+    "Govenaires"
+   ],
+   [
+    "7:39 PM",
+    "Colt Cadets"
+   ],
+   [
+    "7:56 PM",
+    "Genesis"
+   ],
+   [
+    "8:13 PM",
+    "Seattle Cascades"
+   ],
+   [
+    "8:30 PM",
+    "Intermission"
+   ],
+   [
+    "8:47 PM",
+    "Pacific Crest"
+   ],
+   [
+    "9:04 PM",
+    "The Cavaliers"
+   ],
+   [
+    "9:21 PM",
+    "Phantom Regiment"
+   ],
+   [
+    "9:38 PM",
+    "Santa Clara Vanguard"
+   ],
+   [
+    "9:55 PM",
+    "Madison Scouts"
+   ],
+   [
+    "10:12 PM",
+    "Encore - Madison Scouts - Madison, WI"
+   ],
+   [
+    "10:20 PM",
     "Scores Announced"
    ]
   ],
