@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-18 20:00 UTC",
+ "updated": "2026-12-18 20:23 UTC",
  "articles": [
+  {
+   "title": "Corps news and announcements",
+   "url": "https://www.dci.org/news/corps-news-and-announcements-20261218/",
+   "date": "2026-12-18",
+   "image": "https://images.dci.org/wp-content/uploads/2026/12/troopers-corpsnews-lead-20261218-scaled.jpg"
+  },
   {
    "title": "4 easy ways to gift DCI event tickets for the holidays",
    "url": "https://www.dci.org/news/4-easy-ways-to-gift-dci-event-tickets-for-the-holidays/",
@@ -54,15 +60,369 @@
    "url": "https://www.dci.org/news/highlights-2027-drum-corps-international-tour-schedule/",
    "date": "2026-11-25",
    "image": "https://images.dci.org/wp-content/uploads/2026/11/2027-us-map-tour-logo-1024x576.png"
-  },
-  {
-   "title": "Corps news and announcements",
-   "url": "https://www.dci.org/news/corps-news-and-announcements-20261120/",
-   "date": "2026-11-20",
-   "image": "https://images.dci.org/wp-content/uploads/2026/11/northernlightscorpsnews-scaled.jpg"
   }
  ],
  "corps_items": [
+  {
+   "corps": "The Academy",
+   "blurb": "The Academy shared a handful of photos from its Dallas, Texas audition camp.",
+   "link": "https://www.facebook.com/share/p/1CxamZmgjr/",
+   "logo": "https://production.assets.dci.org/5a18117cd670bd001b2e638e_N41XtnNYfxJN3-1R6hEfHF5B49w7kAtX.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "The Battalion",
+   "blurb": "The Battalion’s first full-corps audition camp will take place December 18-19 in Ogden, Utah.",
+   "link": "https://www.facebook.com/share/p/1AbbXb8dRe/",
+   "logo": "https://images.dci.org/wp-content/uploads/2026/08/battalion-logo-600x600-1.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Blue Devils",
+   "blurb": "Blue Devils International’s collab with Top Secret Drum Corps is a must-see video.",
+   "link": "https://www.facebook.com/reel/1932459454389773",
+   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b08_Uzne3m6mvUnKdgmHijfR1ONE_5lXRM_5.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Blue Knights",
+   "blurb": "Blue Knights was in search of timpani and cymbal players at its December 13 SoCal audition camp.",
+   "link": "https://www.facebook.com/share/p/1EQXNWYeCg/",
+   "logo": "https://production.assets.dci.org/5a1b302fd670bd00c13da212_QtXzpIO58Ca5Fxh_TZp9Tt66z_qwM6RG.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Blue Stars",
+   "blurb": "Blue Stars introduced its new corps managers for 2027.",
+   "link": "https://www.facebook.com/bluestars/posts/1585036456992901",
+   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b0b_O-JgnhkTHqeBTb2CX2DmCYHHMzfR9WCa.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Bluecoats",
+   "blurb": "Bluecoats athletic trainer Kylie Robbins Lucas, was spotlighted on the National Athletic Trainers Association Facebook page.",
+   "link": "https://www.facebook.com/bluecoats/posts/1639618771543829",
+   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b0c_wRimxHy5d3FL1RVb48fVoLZBJm6JCPHj.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Boston Crusaders",
+   "blurb": "Boston Crusaders members at the University of North Texas brought some holiday cheer with a special arrangement of “Santa Claus is Coming to Town.”",
+   "link": "https://www.facebook.com/reel/1489777306684060",
+   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b0d_-rL8mWx--vjTIXAXL829d5QRD8ANuyqN.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Carolina Crown",
+   "blurb": "The final in-person Carolina Crown audition for brass, color guard and percussion will take place in Charlotte while video auditions are due by January 1.",
+   "link": "https://www.facebook.com/reel/1721153319801737",
+   "logo": "https://images.dci.org/wp-content/uploads/2026/04/carolina-crown-logo-2026-800x800-1.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "The Cavaliers",
+   "blurb": "Don’t miss this birds-eye view of The Cavaliers’ 2026 production.",
+   "link": "https://www.facebook.com/reel/1376769237809567",
+   "logo": "https://production.assets.dci.org/5ef6c5f9694c8b6b7c436322_BG_EFfjuppP9PJoOcFk1zOl1tQoaFmCE.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Colts",
+   "blurb": "Colts will be active the weekend of December 18-20 for their next audition camp in Kokomo, Indiana.",
+   "link": "https://www.facebook.com/dcicolts/posts/pfbid02z36etp3Rpp88eEpvAALUihmt79EbZkDvQyJf5UkmynKibkKm6XVPLUXDXcgNmsvtl",
+   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b11_A4Ndqer0pihrDjJx8CSsr9chF9_69GxA.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Crossmen",
+   "blurb": "Drum majors can audition at Crossmen’s December 18-20 camp in San Antonio, Texas.",
+   "link": "https://www.facebook.com/CrossmenDBC/posts/1763730095312637",
+   "logo": "https://images.dci.org/wp-content/uploads/2025/05/crossmen-logo-2025-800x800-1.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Eclipse",
+   "blurb": "Eclipse has a brand new logo, announcing a rebrand for the corps’ fifth anniversary.",
+   "link": "https://www.facebook.com/share/p/1GMwvHPjQc/",
+   "logo": "https://images.dci.org/wp-content/uploads/2026/08/eclipse-logo-600x600-1.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Gems",
+   "blurb": "Gems’ video auditions are due by Saturday, December 19.",
+   "link": "https://www.facebook.com/share/p/1G235P2cFi/",
+   "logo": "https://production.assets.dci.org/63c0e2a578e9fe9846012e52_Sy5XkWQB-ipqgaRCpLEzpZNmp7xDX4Do.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Gold",
+   "blurb": "Gold shared a photo gallery from its December audition camp.",
+   "link": "https://www.facebook.com/golddrumcorps/posts/pfbid0qjvHj5aarkju8Q1kV79nDRf7b6KRKF6poYDzBc6L6WS4vggCrjz6xJNSJ52vx1vDl",
+   "logo": "https://images.dci.org/wp-content/uploads/2025/09/gold-logo-2025-800x800-1.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Impulse",
+   "blurb": "Impulse encouraged color guard auditionees to attend the corps’ January 9 audition camp in Cerritos, California.",
+   "link": "https://www.facebook.com/share/p/1E89NDacBo/",
+   "logo": "https://production.assets.dci.org/5a181168d670bd001b2e6373_R9dJDn02NU52v0STlbGASaWwfvlvxRG5.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Les Stentors",
+   "blurb": "Les Stentors highlighted a number of recognitions presented during the corps’ season-ending awards banquet.",
+   "link": "https://www.facebook.com/stentorsdrumcorps/posts/pfbid02BWQdHA4pZXsgaW6Kkb41tZAGxXHQsoZ1oLEnNNSxCZEYrgAVWy3kWAZxvr9r3Dgjl",
+   "logo": "https://production.assets.dci.org/5a1b3067d670bd00c32a3463_8aDsT0vTLbtT_V-b2m4sR-JBjmwkYXLV.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Mandarins",
+   "blurb": "Mandarins’ video audition submissions are due on December 20.",
+   "link": "https://www.facebook.com/mandarins.sacramento/posts/1597506445750304",
+   "logo": "https://production.assets.dci.org/5a181168d670bd001b2e637c_hsc3QNRMPgTFcrZ7cGL5SZnfVa-ElLRW.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Memphis Blues",
+   "blurb": "Memphis Blues shared a video of its front ensemble performing at a December audition camp.",
+   "link": "https://www.facebook.com/share/v/1L16v8kwWy/",
+   "logo": "https://production.assets.dci.org/64147c14bf02071332073132_8f8seLY08A04kC-OdXNkRg7WqzDnZ46P.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Music City",
+   "blurb": "Music City is holding drum major auditions January 15-17 in Franklin, Tennessee.",
+   "link": "https://www.facebook.com/share/p/1L9BZSZkMF/",
+   "logo": "https://production.assets.dci.org/60745db031aad24c2a28bf82_NX3k9OaDxEwg3iY32PA_0HopnnIN4zNi.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Pacific Crest",
+   "blurb": "Pacific Crest shared a recap video from its recent Southern California audition weekend.",
+   "link": "https://www.facebook.com/share/v/1MBsi3QibJ/",
+   "logo": "https://production.assets.dci.org/5a18117cd670bd001b2e6380_ig_O2i2w44kMY9sAdB33wfyR7FxaUwnq.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Phantom Regiment",
+   "blurb": "The winter edition of the Regiment Report newsletter is out.",
+   "link": "https://regiment.org/regiment-report-winter-2026/",
+   "logo": "https://images.dci.org/wp-content/uploads/2026/08/phantom-regiment-logo-modern-600x600-1.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Raiders",
+   "blurb": "Raiders introduced its 2027 percussion staff leadership.",
+   "link": "https://www.facebook.com/share/p/1ABJN6Ha2c/",
+   "logo": "https://production.assets.dci.org/5a18117cd670bd001b2e6383_M-wCmu1XspKtixIv688vfTOMs0dcz8ny.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "River City Rhythm",
+   "blurb": "Registration is still open for River City Rhythm’s December audition camp.",
+   "link": "https://www.facebook.com/share/p/1EPhqvtSTs/",
+   "logo": "https://production.assets.dci.org/5a18117cd670bd001b2e6385_EwteLulOtHFmWAzjvcolDGTkPzuQf6z2.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Santa Clara Vanguard",
+   "blurb": "Donating $250 or more will get your name on the back of the Santa Clara Vanguard equipment truck during the corps’ 2027 season.",
+   "link": "https://www.facebook.com/SCV/posts/pfbid0CC3zhwwAzeAHY3ngxFeJ678J2pDdutFJQNjf2gdxu5JD4VLyKQo577jTW13yZZ8kl",
+   "logo": "https://production.assets.dci.org/5a181189d670bd001a3d7667_kBC05CQk-TmysXsCUfxZoS4jODaJGKp_.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Seattle Cascades",
+   "blurb": "Seattle Cascades shared photos from its December audition camp.",
+   "link": "https://www.facebook.com/share/p/1EZzgw6J9x/",
+   "logo": "https://production.assets.dci.org/65fc6116a20db2fb6f043d52_IZ3CjfyeBATPeR4OHRFqVOcjrfPJ5SJf.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Spartans",
+   "blurb": "Virtual battery percussion auditions for the Spartans close Sunday, December 20.",
+   "link": "https://www.facebook.com/reel/1477393661214797",
+   "logo": "https://production.assets.dci.org/5a18117cd670bd001b2e638b_jyGwm7j5R3SuNK_dQCJUOVXTpzNkXYp3.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Troopers",
+   "blurb": "Troopers unveiled the musical selections for the corps’ 2027 production, “America’s Core.”",
+   "link": "https://www.facebook.com/reel/1182208248036122",
+   "logo": "https://production.assets.dci.org/63db1ffdf3587c77c40c26f4_e7iiBM79ch4cFFFPGleYxCjMd54izkiu.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Bushwackers",
+   "blurb": "Bushwackers’ year-end giving campaign is up and running.",
+   "link": "https://bushwackersdc.org/bushwackers-year-end-giving/",
+   "logo": "https://production.assets.dci.org/6515b6a9e471c33c5807f562_ymGvhSvIhpgoM50b5D8DQ9TeaKj2kOp6.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Cincinnati Tradition",
+   "blurb": "Take a peek inside Cincinnati Tradition’s latest audition camp.",
+   "link": "https://www.facebook.com/CincinnatiTradition/posts/pfbid0QD979aQcmtNf6PBhLEzNBKFyU4iMYRYMqbXLokgq5zmqn4obTgMxQjrPsx4mkNrcl",
+   "logo": "https://production.assets.dci.org/6515b5d0faa75784aa051262_mgL4Z8piwopCeEEL4vA4j4eB93wcssKG.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Columbus Saints",
+   "blurb": "Columbus Saints’ next in-person audition opportunity will take place January 16.",
+   "link": "https://www.facebook.com/columbussaints/posts/pfbid0NUzdgVgBd27ok3j5fj14h4toAeAcn5ogA4GXJLrPPu2QPYMwe6BQrUq6txBJzVJol",
+   "logo": "https://production.assets.dci.org/6515b519c5719f2f750c6523_SqqK4Cn9UhX-4QUjZPIx4UtHF7PvCAcG.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Fusion Core",
+   "blurb": "Fusion Core shared photos from its recent membership day open house.",
+   "link": "https://www.facebook.com/share/p/1VNSJZvEhS/",
+   "logo": "https://production.assets.dci.org/6515b3a5c5719f2f750c6522_dEBpFd9ZsYb6wXD9Dk7KWaxApXo9pJc0.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Govenaires",
+   "blurb": "Govenaires’ 100th anniversary season is off to a great start. See photos from its 2027 season kickoff day.",
+   "link": "https://www.facebook.com/share/p/18rk3A5air/",
+   "logo": "https://production.assets.dci.org/6515b2eb538cb30314083e05_fCkEbmkpkV4JFFpAWc8-2DfGV4RcOqlF.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Hawthorne Caballeros",
+   "blurb": "Brass and percussion can audition for the Hawthorne Caballeros on December 19 and 20 in Ramsey, New Jersey.",
+   "link": "https://www.facebook.com/share/p/1eEuHeHSSK/",
+   "logo": "https://production.assets.dci.org/6515b1fc538cb30314083e04_ZfE4tprbZukslkzEhh1M8jL3jBYlErM1.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "MBI",
+   "blurb": "MBI is mourning the loss of former corps director and board member Jeff Burnham.",
+   "link": "https://mbiarts.org/2026/12/remembering-jeff-burnham/",
+   "logo": "https://production.assets.dci.org/671bb42c861a8018110790e2_tJH3PBV-EOZwViLH6MhAuWHCDcaXirKI.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Northern Lights",
+   "blurb": "Northern Lights’ second audition camp for the 2027 season will take place December 19 in Belding, Michigan.",
+   "link": "https://www.facebook.com/photo/?fbid=1154348074071317&amp;set=a.244349958404471",
+   "logo": "https://images.dci.org/wp-content/uploads/2026/11/northern-lights-logo-2026-600x600-1.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Reading Buccaneers",
+   "blurb": "Reading Buccaneers is hiring for positions on its media team.",
+   "link": "https://www.facebook.com/readingbuccaneers/posts/1614493014056634",
+   "logo": "https://production.assets.dci.org/6515a72364801ac41c080e23_KXplljOajr795twFBXH02vRKOaTXswT9.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Rogues Hollow Regiment",
+   "blurb": "Rogues Hollow Regiment introduced its 2027 percussion staff.",
+   "link": "https://www.facebook.com/rhrdbc/posts/1190916816927995",
+   "logo": "https://production.assets.dci.org/651b13984df3159f380878c5_AbSzwYNRS9TDSF64ejU91hVWWrhWUKXs.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Sunrisers",
+   "blurb": "Sunrisers launched a brand new online store.",
+   "link": "https://www.sunrisersdrumcorps.org/store.html#/",
+   "logo": "https://production.assets.dci.org/657b18c9ec350f75bd05b792_QgeuOSjQFJ6469rKksKpLGYdMMM7R6AC.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "White Sabers",
+   "blurb": "White Sabers has open positions in all sections ahead of its January 10 audition camp in Williamsport, Pennsylvania.",
+   "link": "https://www.facebook.com/whitesabers/posts/1602943968536494",
+   "logo": "https://production.assets.dci.org/6515afb0538cb30314083e03_t2r19Qsr6NV5-mECGLkA8f2P3Sp0ejPL.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Guardians – McKinney, TX",
+   "blurb": "Guardians’ first full-corps audition camp for 2027 is on December 19 in Garland, Texas.",
+   "link": "https://www.facebook.com/share/p/1bqEBikz91/",
+   "logo": "https://images.dci.org/wp-content/uploads/2026/10/guardians-logo-400x400-1.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Lutheran Vanguard – Appleton, WI",
+   "blurb": "Registration is now open for Lutheran Vanguard’s 2027 season.",
+   "link": "https://www.facebook.com/share/p/1GGDA9AZXf/",
+   "logo": "https://images.dci.org/wp-content/uploads/2025/06/luthern-vanguard-WI-SS-logo.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Rockford Rhythm – Rockford, IL",
+   "blurb": "Rockford Rhythm is expanding its scope, adding brass, woodwinds and color guard performers to the ensemble.",
+   "link": "https://www.facebook.com/share/p/1E8fAfPJHN/",
+   "logo": "https://images.dci.org/wp-content/uploads/2026/11/rockford-rhythm-SS-logo.png",
+   "kind": "news",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Sky Ryders – Hutchinson, KS",
+   "blurb": "Sky Ryders introduced its 2027 brass staff.",
+   "link": "https://www.facebook.com/share/p/1FSqBfw4L9/",
+   "logo": "https://production.assets.dci.org/65cf7eb6824d2ae1d00683f3_nek-WQjyLjCbcZHhqBEs4I3opo3cbpJ3.png",
+   "kind": "announcement",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Sonus Brass Theater – Woodbridge, VA",
+   "blurb": "Sonus shared details for its upcoming open house on January 17.",
+   "link": "https://www.facebook.com/share/p/1Vm6Emraak/",
+   "logo": "https://production.assets.dci.org/63d2d8592dee86587e034704_Ixr_9Y2WlyUv8CGB4QQA9foL-CaYJcOR.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
+  {
+   "corps": "Steel City Ambassadors – Gibsonia, PA",
+   "blurb": "Steel City Ambassadors’ last audition of 2026 is scheduled for December 20.",
+   "link": "https://www.facebook.com/share/p/1DkR7Q7d95/",
+   "logo": "https://production.assets.dci.org/65b351aca5a41f902e0a5062_DWxlpKLOiEh_8lnTDHOiaD9lbgxiIM-2.png",
+   "kind": "auditions",
+   "date": "2026-12-18"
+  },
   {
    "corps": "7th Regiment",
    "blurb": "7th Regiment introduced its 2027 brass staff.",
@@ -790,366 +1150,6 @@
    "logo": "https://production.assets.dci.org/65cf7eb6824d2ae1d00683f3_nek-WQjyLjCbcZHhqBEs4I3opo3cbpJ3.png",
    "kind": "auditions",
    "date": "2026-12-04"
-  },
-  {
-   "corps": "The Battalion",
-   "blurb": "The Battalion is hosting a color guard audition camp in Elizabethtown, Kentucky on December 5.",
-   "link": "https://www.facebook.com/share/p/1DBwqna5uq/",
-   "logo": "https://images.dci.org/wp-content/uploads/2026/08/battalion-logo-600x600-1.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Blue Devils",
-   "blurb": "Blue Devils has a full corps audition weekend coming up in Northern California, November 27-29.",
-   "link": "https://www.facebook.com/share/p/1E3j7VvYcT/",
-   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b08_Uzne3m6mvUnKdgmHijfR1ONE_5lXRM_5.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Blue Knights",
-   "blurb": "Blue Knights shared a gallery of images from the corps’ first Denver, Colorado audition camp.",
-   "link": "https://www.facebook.com/share/p/1BzTUSEByT/",
-   "logo": "https://production.assets.dci.org/5a1b302fd670bd00c13da212_QtXzpIO58Ca5Fxh_TZp9Tt66z_qwM6RG.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Blue Stars",
-   "blurb": "Blue Stars invited anyone interested in the corps to attend a general membership webinar on Sunday, November 29.",
-   "link": "https://www.facebook.com/bluestars/posts/1561272149369332",
-   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b0b_O-JgnhkTHqeBTb2CX2DmCYHHMzfR9WCa.png",
-   "kind": "news",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Bluecoats",
-   "blurb": "Bluecoats mourned the passing of corps Hall of Fame member Iva Johnson.",
-   "link": "https://www.facebook.com/bluecoats/posts/1613398854165821",
-   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b0c_wRimxHy5d3FL1RVb48fVoLZBJm6JCPHj.png",
-   "kind": "news",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Boston Crusaders",
-   "blurb": "Boston Crusaders will head to Canada on its 2027 summer tour to be featured guests alongside the Calgary Stampede Showband at a variety of events.",
-   "link": "https://www.facebook.com/share/p/1C6CcPrxKt/",
-   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b0d_-rL8mWx--vjTIXAXL829d5QRD8ANuyqN.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Carolina Crown",
-   "blurb": "Carolina Crown shared a handful of photos from its November 20-22 audition weekend.",
-   "link": "https://www.facebook.com/share/p/1QsQYoXE6g/",
-   "logo": "https://images.dci.org/wp-content/uploads/2026/04/carolina-crown-logo-2026-800x800-1.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "The Cavaliers",
-   "blurb": "The Cavaliers introduced their 2027 visual staff members.",
-   "link": "https://www.facebook.com/share/p/1daxyogQu1/",
-   "logo": "https://production.assets.dci.org/5ef6c5f9694c8b6b7c436322_BG_EFfjuppP9PJoOcFk1zOl1tQoaFmCE.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Colts",
-   "blurb": "Colts’ 2027 visual team is ready to get the season started.",
-   "link": "https://www.facebook.com/dcicolts/posts/1611680501000446",
-   "logo": "https://production.assets.dci.org/5a181124d670bd001f490b11_A4Ndqer0pihrDjJx8CSsr9chF9_69GxA.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Columbians",
-   "blurb": "Columbians shared details for its upcoming audition camp in McMinnville, Oregon on December 5.",
-   "link": "https://www.facebook.com/share/p/1EbwsJKxAw/",
-   "logo": "https://production.assets.dci.org/5a1b3042d670bd00c32a3462_hwL7IfrTqh2Z6YCegGpdUCjjdF1vJ-tV.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Crossmen",
-   "blurb": "Crossmen’s color guard is holding a trio of audition dates in December.",
-   "link": "https://www.facebook.com/CrossmenDBC/posts/1738259947859652",
-   "logo": "https://images.dci.org/wp-content/uploads/2025/05/crossmen-logo-2025-800x800-1.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Eclipse",
-   "blurb": "Eclipse teased the title of the Indianapolis Open Class corps’ 2027 production, “Evolve.”",
-   "link": "https://www.facebook.com/share/v/1dRZGm3wJZ/",
-   "logo": "https://images.dci.org/wp-content/uploads/2026/08/eclipse-logo-600x600-1.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Heat Wave",
-   "blurb": "Heat Wave announced a significant decrease in its 2027 tuition cost, the corps’ lowest since 2017.",
-   "link": "https://www.facebook.com/share/p/19sdFwvgZC/",
-   "logo": "https://production.assets.dci.org/5d9b614a694c8b05762f3902_TuYpYgniLaWoaoduIsoysCg-IDQD4EU2.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Madison Scouts",
-   "blurb": "Madison Scouts is hiring an audio engineer to help shape the sound of its 2027 production.",
-   "link": "https://www.facebook.com/share/p/1FrcsTqiUC/",
-   "logo": "https://production.assets.dci.org/5a181168d670bd001b2e637b_XVfT9k-W5gcOkuQ6X0dN90CVLLeqv2HY.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Mandarins",
-   "blurb": "Meet the entire Mandarins instructional staff.",
-   "link": "https://www.facebook.com/mandarins.sacramento/posts/1573048231529459",
-   "logo": "https://production.assets.dci.org/5a181168d670bd001b2e637c_hsc3QNRMPgTFcrZ7cGL5SZnfVa-ElLRW.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Memphis Blues",
-   "blurb": "DCI Hall of Fame member Tom Aungst joins the Memphis Blues staff as percussion advisor.",
-   "link": "https://www.facebook.com/share/p/1CJYjjCW5J/",
-   "logo": "https://production.assets.dci.org/64147c14bf02071332073132_8f8seLY08A04kC-OdXNkRg7WqzDnZ46P.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Music City",
-   "blurb": "Music City introduced its 2027 percussion staff members.",
-   "link": "https://www.facebook.com/share/p/1FdAM9dJba/",
-   "logo": "https://production.assets.dci.org/60745db031aad24c2a28bf82_NX3k9OaDxEwg3iY32PA_0HopnnIN4zNi.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Pacific Crest",
-   "blurb": "Pacific Crest has an upcoming audition camp in Diamond Bar, California, December 5-6.",
-   "link": "https://www.facebook.com/share/p/1E3bLRXhS1/",
-   "logo": "https://production.assets.dci.org/5a18117cd670bd001b2e6380_ig_O2i2w44kMY9sAdB33wfyR7FxaUwnq.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Phantom Regiment",
-   "blurb": "Phantom Regiment will adopt Stanbury Uniforms as its official uniform provider beginning in 2027.",
-   "link": "https://www.facebook.com/share/p/1eQGFLNMe5/",
-   "logo": "https://images.dci.org/wp-content/uploads/2026/08/phantom-regiment-logo-modern-600x600-1.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Raiders",
-   "blurb": "Raiders helped out the Nā Koa Ali’i Hawaii All-State Marching Band by providing its drums for use in the Macy’s Thanksgiving Day Parade.",
-   "link": "https://www.facebook.com/share/p/1KVfg4N4H5/",
-   "logo": "https://production.assets.dci.org/5a18117cd670bd001b2e6383_M-wCmu1XspKtixIv688vfTOMs0dcz8ny.png",
-   "kind": "news",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Santa Clara Vanguard",
-   "blurb": "Vanguard shared a gallery of images from its Texas auditions.",
-   "link": "https://www.facebook.com/share/p/1A3m9xg4Ap/",
-   "logo": "https://production.assets.dci.org/5a181189d670bd001a3d7667_kBC05CQk-TmysXsCUfxZoS4jODaJGKp_.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Seattle Cascades",
-   "blurb": "Go inside the Cascades’ November audition camp with this photo series.",
-   "link": "https://www.facebook.com/share/p/1CfgSNGuzN/",
-   "logo": "https://production.assets.dci.org/65fc6116a20db2fb6f043d52_IZ3CjfyeBATPeR4OHRFqVOcjrfPJ5SJf.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Spartans",
-   "blurb": "Spartans shared photos from its recent audition experience camp in Virginia.",
-   "link": "https://www.facebook.com/share/p/1Lq7D6UpBT/",
-   "logo": "https://production.assets.dci.org/5a18117cd670bd001b2e638b_jyGwm7j5R3SuNK_dQCJUOVXTpzNkXYp3.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Spirit of Atlanta",
-   "blurb": "Nominations for Spirit of Atlanta’s Hall of Fame are now open.",
-   "link": "https://www.facebook.com/SpiritofAtlanta/posts/1753537463003635",
-   "logo": "https://production.assets.dci.org/63db1d184f749ab6c1031403_kq1KhesMNe83jr9WLQnnVs6XIi0WPWi2.png",
-   "kind": "news",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Troopers",
-   "blurb": "Troopers is seeking a performer for a featured timpani role in its 2027 production.",
-   "link": "https://www.troopersdrumcorps.org/single-post/troopers-seeking-performer-for-featured-timpani-role",
-   "logo": "https://production.assets.dci.org/63db1ffdf3587c77c40c26f4_e7iiBM79ch4cFFFPGleYxCjMd54izkiu.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Zephyrus",
-   "blurb": "Zephyrus shared info and registration for its upcoming December and January audition dates.",
-   "link": "https://www.facebook.com/share/r/1JQMoyEjXJ/",
-   "logo": "https://production.assets.dci.org/5e8aa71b694c8b5695293482_BvFsrquBM3COVyHNDR6XSMskPuv_0F6F.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Bushwackers",
-   "blurb": "Bushwackers’ membership day is on November 28, kicking off the corps’ slate of audition dates.",
-   "link": "https://www.facebook.com/share/p/19UUzMSLfs/",
-   "logo": "https://production.assets.dci.org/6515b6a9e471c33c5807f562_ymGvhSvIhpgoM50b5D8DQ9TeaKj2kOp6.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Cincinnati Tradition",
-   "blurb": "Cincinnati Tradition shared photos from its recent audition camp.",
-   "link": "https://www.facebook.com/share/p/1JnCQKeJtf/",
-   "logo": "https://production.assets.dci.org/6515b5d0faa75784aa051262_mgL4Z8piwopCeEEL4vA4j4eB93wcssKG.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Fusion Core",
-   "blurb": "Fusion Core shared the repertoire included in its 2027 production.",
-   "link": "https://www.facebook.com/share/p/19YAfgGSrH/",
-   "logo": "https://production.assets.dci.org/6515b3a5c5719f2f750c6522_dEBpFd9ZsYb6wXD9Dk7KWaxApXo9pJc0.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Govenaires",
-   "blurb": "Govenaires shared a funny video to announce its 2027 tour schedule.",
-   "link": "https://www.facebook.com/share/v/1HA2NgU6p2/",
-   "logo": "https://production.assets.dci.org/6515b2eb538cb30314083e05_fCkEbmkpkV4JFFpAWc8-2DfGV4RcOqlF.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Hawthorne Caballeros",
-   "blurb": "The Hawthorne Caballeros continued to tease their 2027 show title.",
-   "link": "https://www.facebook.com/share/p/1A4cfNSxZ1/",
-   "logo": "https://production.assets.dci.org/6515b1fc538cb30314083e04_ZfE4tprbZukslkzEhh1M8jL3jBYlErM1.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Hurricanes",
-   "blurb": "Hurricanes shared a detailed schedule for their November 29 open house.",
-   "link": "https://www.facebook.com/cthurricanes/posts/1668178068684511",
-   "logo": "https://production.assets.dci.org/6515a72064801ac41c080e22_iBnMbN1ndcNvLRtQ-z46jPPzuaW4sEzL.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "MBI",
-   "blurb": "MBI is throwing a gala to celebrate the corps’ 80th anniversary on December 3 in St. Anthony, Minnesota.",
-   "link": "https://www.facebook.com/share/p/1BKX83J7Xt/",
-   "logo": "https://production.assets.dci.org/671bb42c861a8018110790e2_tJH3PBV-EOZwViLH6MhAuWHCDcaXirKI.png",
-   "kind": "news",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Northern Lights",
-   "blurb": "Northern Lights had a strong turnout for its fall brass and color guard educational clinic.",
-   "link": "https://www.facebook.com/share/p/1RMQ7nHh9Q/",
-   "logo": "https://images.dci.org/wp-content/uploads/2026/11/northern-lights-logo-2026-600x600-1.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Reading Buccaneers",
-   "blurb": "Reading Buccaneers shared details for its upcoming membership day on November 29.",
-   "link": "https://www.facebook.com/readingbuccaneers/posts/1590655373107065",
-   "logo": "https://production.assets.dci.org/6515a72364801ac41c080e23_KXplljOajr795twFBXH02vRKOaTXswT9.png",
-   "kind": "news",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Rogues Hollow Regiment",
-   "blurb": "Registration for Rogues Hollow Regiment’s December 12-13 camp is now open.",
-   "link": "https://www.facebook.com/rhrdbc/posts/1173239415362402",
-   "logo": "https://production.assets.dci.org/651b13984df3159f380878c5_AbSzwYNRS9TDSF64ejU91hVWWrhWUKXs.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Sunrisers",
-   "blurb": "Sunrisers announced the names of its 2027 brass caption leadership.",
-   "link": "https://www.facebook.com/share/p/1E1Ai4HgeE/",
-   "logo": "https://production.assets.dci.org/657b18c9ec350f75bd05b792_QgeuOSjQFJ6469rKksKpLGYdMMM7R6AC.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "White Sabers",
-   "blurb": "White Sabers’ visual staff team is returning for 2027.",
-   "link": "https://www.facebook.com/whitesabers/posts/1574414261389465",
-   "logo": "https://production.assets.dci.org/6515afb0538cb30314083e03_t2r19Qsr6NV5-mECGLkA8f2P3Sp0ejPL.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Blue Saints Drum &amp; Bugle Corps – Sudbury, ON",
-   "blurb": "Blue Saints shared a recap of a recent holiday parade performance.",
-   "link": "https://www.facebook.com/share/r/18oeJegrHv/",
-   "logo": "https://images.dci.org/wp-content/uploads/2025/06/blue-saints-SS-logo.png",
-   "kind": "news",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Bluecoats Rhythm IN BLUE Canton, OH",
-   "blurb": "Bluecoats announced a number of exciting upgrades to its Rhythm IN BLUE program.",
-   "link": "https://bluecoats.com/news/2026/11/23/exciting-upgrades-rhythm-in-blue",
-   "logo": "https://images.dci.org/wp-content/uploads/2025/06/Rhythm-in-Blue-Vert-Full-Color-800x800-1.png",
-   "kind": "announcement",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Carolina Gold – Winston-Salem, NC",
-   "blurb": "Interested performers can register for Carolina Gold’s December 5 audition experience camp today.",
-   "link": "https://www.facebook.com/share/p/1E4y4hyfL3/",
-   "logo": "https://production.assets.dci.org/6760fe217a240f0613095042_GUR1oM1qpXSiUp-npAMh684NjCX-1VFU.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "IMPACT Drum &amp; Bugle Corps – Orlando, FL",
-   "blurb": "IMPACT shared information for its December and January open house days.",
-   "link": "https://www.facebook.com/share/p/16TzLKLABND/",
-   "logo": "https://production.assets.dci.org/63c99836f125e2bce3017262_BCvcLOdo89b8EXdqpcgY3Rx2-KZ0kIy9.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Lonestar Regiment – Denton, TX",
-   "blurb": "Lonestar Regiment’s audition packets are now available ahead of its December 12 audition date.",
-   "link": "https://lonestarregiment.org/",
-   "logo": "https://images.dci.org/wp-content/uploads/2026/11/lonestar-regiment-logo-SS-800x800-1.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Sky Ryders – Hutchinson, KS",
-   "blurb": "Sky Ryders is hosting a color guard audition camp on December 12 in Waxahachie, Texas.",
-   "link": "https://www.facebook.com/share/p/1Fyf9ywWAU/",
-   "logo": "https://production.assets.dci.org/65cf7eb6824d2ae1d00683f3_nek-WQjyLjCbcZHhqBEs4I3opo3cbpJ3.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
-  },
-  {
-   "corps": "Troopers Legacy Corps – Casper, WY",
-   "blurb": "Registration for prospective performers is now open for the Troopers Legacy Corps.",
-   "link": "https://trooperslegacycorps.boosterhub.com/register/19818",
-   "logo": "https://production.assets.dci.org/63db1ffdf3587c77c40c26f4_e7iiBM79ch4cFFFPGleYxCjMd54izkiu.png",
-   "kind": "auditions",
-   "date": "2026-11-27"
   }
  ]
 }
