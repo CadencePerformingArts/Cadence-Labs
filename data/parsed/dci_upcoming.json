@@ -2025,64 +2025,6 @@
   "_seen": "2026-12-21"
  },
  {
-  "url": "https://www.dci.org/events/2026-so-cal-classic-open-class-pacific-championship-finals/",
-  "name": "So Cal Classic: Open Class Pacific Championship Finals",
-  "location": "Buena Park, CA",
-  "date_display": "July 12, 2026",
-  "date": "2026-07-12",
-  "lineup": [
-   "Sacramento Freelancers",
-   "Blue Devils C",
-   "Golden Empire",
-   "Impulse",
-   "Gold",
-   "Blue Devils B"
-  ],
-  "schedule": [
-   [
-    "5:30 PM",
-    "Gates Open"
-   ],
-   [
-    "7:00 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "7:10 PM",
-    "Sacramento Freelancers"
-   ],
-   [
-    "7:27 PM",
-    "Blue Devils C"
-   ],
-   [
-    "7:44 PM",
-    "Golden Empire"
-   ],
-   [
-    "8:01 PM",
-    "Intermission"
-   ],
-   [
-    "8:18 PM",
-    "Impulse"
-   ],
-   [
-    "8:35 PM",
-    "Gold"
-   ],
-   [
-    "8:52 PM",
-    "Blue Devils B"
-   ],
-   [
-    "9:17 PM",
-    "Retreat"
-   ]
-  ],
-  "_seen": "2026-12-21"
- },
- {
   "url": "https://www.dci.org/events/2026-brass-impact/",
   "name": "Brass Impact",
   "location": "Olathe, KS",
@@ -3275,6 +3217,64 @@
   "_seen": "2026-12-21"
  },
  {
+  "url": "https://www.dci.org/events/2026-march-on/",
+  "name": "March On!",
+  "location": "Champlin, MN",
+  "date_display": "July 22, 2026",
+  "date": "2026-07-22",
+  "lineup": [
+   "RCR Street Club",
+   "MBI",
+   "Govenaires",
+   "Colt Cadets",
+   "Columbians",
+   "River City Rhythm"
+  ],
+  "schedule": [
+   [
+    "6:00 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:10 PM",
+    "RCR Street Club"
+   ],
+   [
+    "7:22 PM",
+    "MBI"
+   ],
+   [
+    "7:39 PM",
+    "Govenaires"
+   ],
+   [
+    "7:56 PM",
+    "Colt Cadets"
+   ],
+   [
+    "8:13 PM",
+    "Columbians"
+   ],
+   [
+    "8:30 PM",
+    "River City Rhythm"
+   ],
+   [
+    "8:47 PM",
+    "Encore - River City Rhythm - Anoka, MN"
+   ],
+   [
+    "8:55 PM",
+    "Scores Announced"
+   ]
+  ],
+  "_seen": "2026-12-21"
+ },
+ {
   "url": "https://www.dci.org/events/2026-dci-birmingham/",
   "name": "DCI Birmingham",
   "location": "Birmingham, AL",
@@ -3741,100 +3741,6 @@
    ]
   ],
   "bag_policy": "Center Parc Stadium will enforce security policies including the use of metal detectors, prohibited items, and a CLEAR BAG POLICY. Only approved clear bags will be permitted in the stadium. For more information, please visit the Center Parc Stadium Game Day Website .",
-  "_seen": "2026-12-21"
- },
- {
-  "url": "https://www.dci.org/events/2026-midwestern-championship/",
-  "name": "Midwestern Championship",
-  "location": "DeKalb, IL",
-  "date_display": "July 25, 2026",
-  "date": "2026-07-25",
-  "lineup": [
-   "The ConneXion",
-   "Northern Lights",
-   "Govenaires",
-   "Colt Cadets",
-   "Columbians",
-   "River City Rhythm",
-   "Genesis",
-   "Seattle Cascades",
-   "Pacific Crest",
-   "Madison Scouts",
-   "The Cavaliers",
-   "Santa Clara Vanguard",
-   "Phantom Regiment"
-  ],
-  "schedule": [
-   [
-    "5:00 PM",
-    "Gates Open"
-   ],
-   [
-    "6:30 PM",
-    "Welcome & National Anthem"
-   ],
-   [
-    "6:40 PM",
-    "The ConneXion"
-   ],
-   [
-    "6:52 PM",
-    "Northern Lights"
-   ],
-   [
-    "7:09 PM",
-    "Govenaires"
-   ],
-   [
-    "7:26 PM",
-    "Colt Cadets"
-   ],
-   [
-    "7:43 PM",
-    "Columbians"
-   ],
-   [
-    "8:00 PM",
-    "River City Rhythm"
-   ],
-   [
-    "8:17 PM",
-    "Intermission"
-   ],
-   [
-    "8:34 PM",
-    "Genesis"
-   ],
-   [
-    "8:51 PM",
-    "Seattle Cascades"
-   ],
-   [
-    "9:08 PM",
-    "Pacific Crest"
-   ],
-   [
-    "9:25 PM",
-    "Madison Scouts"
-   ],
-   [
-    "9:42 PM",
-    "The Cavaliers"
-   ],
-   [
-    "9:59 PM",
-    "Santa Clara Vanguard"
-   ],
-   [
-    "10:16 PM",
-    "Phantom Regiment"
-   ],
-   [
-    "10:24 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "About About Contact Us Ethics & Compliance DCI DEI: In Step Bylaws, Policies, Procedures Scholarship Opportunities Board of Directors DCI Hall of Fame Employment Our Partners Schedule &",
   "_seen": "2026-12-21"
  },
  {
@@ -4348,6 +4254,84 @@
    ]
   ],
   "bag_policy": "Marshall Athletics enforces a Clear Bag Policy. More information can be found here .",
+  "_seen": "2026-12-21"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-summer-music-games-of-southwest-virginia/",
+  "name": "Summer Music Games of Southwest Virginia",
+  "location": "Salem, VA",
+  "date_display": "July 29, 2026",
+  "date": "2026-07-29",
+  "lineup": [
+   "Carolina Gold",
+   "Heat Wave",
+   "Raiders",
+   "The Academy",
+   "Music City",
+   "Spirit of Atlanta",
+   "Crossmen",
+   "Blue Stars",
+   "Carolina Crown"
+  ],
+  "schedule": [
+   [
+    "5:00 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:10 PM",
+    "Carolina Gold"
+   ],
+   [
+    "7:22 PM",
+    "Heat Wave"
+   ],
+   [
+    "7:39 PM",
+    "Raiders"
+   ],
+   [
+    "7:56 PM",
+    "The Academy"
+   ],
+   [
+    "8:13 PM",
+    "Music City"
+   ],
+   [
+    "8:30 PM",
+    "Spirit of Atlanta"
+   ],
+   [
+    "8:47 PM",
+    "Intermission"
+   ],
+   [
+    "9:04 PM",
+    "Crossmen"
+   ],
+   [
+    "9:21 PM",
+    "Blue Stars"
+   ],
+   [
+    "9:38 PM",
+    "Carolina Crown"
+   ],
+   [
+    "9:55 PM",
+    "Encore - Carolina Crown - Fort Mill, SC"
+   ],
+   [
+    "10:03 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "Salem Stadium does have a Clear Bag Policy. More detailed information regarding bags and stadium policies can be found here . All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
   "_seen": "2026-12-21"
  },
  {
