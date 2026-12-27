@@ -44,19 +44,6 @@
   "_seen": "2026-12-27"
  },
  {
-  "url": "https://www.dci.org/events/2026-santa-clara-vanguard-showcase/",
-  "name": "Santa Clara Vanguard Showcase",
-  "location": "Moscow, ID",
-  "date_display": "June 26, 2026",
-  "date": "2026-06-26",
-  "lineup": [
-   "Columbians",
-   "Gems",
-   "Santa Clara Vanguard"
-  ],
-  "_seen": "2026-12-27"
- },
- {
   "url": "https://www.dci.org/events/2026-barnum-festival-champions-on-parade/",
   "name": "Barnum Festival: Champions on Parade",
   "location": "Shelton, CT",
@@ -732,6 +719,79 @@
    ]
   ],
   "bag_policy": "There is no enforced bag policy for this event. For security and efficiency, all attendees are encouraged to keep all personal items to a minimum.",
+  "_seen": "2026-12-27"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-dci-capital-classic/",
+  "name": "DCI Capital Classic",
+  "location": "Sacramento, CA",
+  "date_display": "July 3, 2026",
+  "date": "2026-07-03",
+  "lineup": [
+   "Sparta Ignite",
+   "Golden Empire",
+   "Impulse",
+   "Gold",
+   "Mandarins Alumni Corps",
+   "Seattle Cascades",
+   "The Academy",
+   "Santa Clara Vanguard",
+   "Bluecoats"
+  ],
+  "schedule": [
+   [
+    "4:00 PM",
+    "Gates Open"
+   ],
+   [
+    "6:30 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "6:40 PM",
+    "Sparta Ignite"
+   ],
+   [
+    "6:52 PM",
+    "Golden Empire"
+   ],
+   [
+    "7:07 PM",
+    "Impulse"
+   ],
+   [
+    "7:22 PM",
+    "Gold"
+   ],
+   [
+    "7:37 PM",
+    "Mandarins Alumni Corps"
+   ],
+   [
+    "7:52 PM",
+    "Intermission"
+   ],
+   [
+    "8:22 PM",
+    "Seattle Cascades"
+   ],
+   [
+    "8:40 PM",
+    "The Academy"
+   ],
+   [
+    "8:58 PM",
+    "Santa Clara Vanguard"
+   ],
+   [
+    "9:16 PM",
+    "Bluecoats"
+   ],
+   [
+    "9:41 PM",
+    "Scores Announced"
+   ]
+  ],
   "_seen": "2026-12-27"
  },
  {
