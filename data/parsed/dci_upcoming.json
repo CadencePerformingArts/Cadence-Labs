@@ -4270,6 +4270,75 @@
   "_seen": "2026-12-31"
  },
  {
+  "url": "https://www.dci.org/events/2026-dci-annapolis/",
+  "name": "DCI Annapolis",
+  "location": "Annapolis, MD",
+  "date_display": "July 28, 2026",
+  "date": "2026-07-28",
+  "lineup": [
+   "Raiders",
+   "Spartans",
+   "Pacific Crest",
+   "Blue Knights",
+   "Troopers",
+   "Colts",
+   "Boston Crusaders",
+   "Blue Devils"
+  ],
+  "schedule": [
+   [
+    "5:30 PM",
+    "Gates Open"
+   ],
+   [
+    "6:30 PM",
+    "Welcome"
+   ],
+   [
+    "6:40 PM",
+    "Raiders"
+   ],
+   [
+    "6:57 PM",
+    "Spartans"
+   ],
+   [
+    "7:14 PM",
+    "Pacific Crest"
+   ],
+   [
+    "7:31 PM",
+    "Blue Knights"
+   ],
+   [
+    "7:48 PM",
+    "Intermission"
+   ],
+   [
+    "8:05 PM",
+    "Troopers"
+   ],
+   [
+    "8:22 PM",
+    "Colts"
+   ],
+   [
+    "8:39 PM",
+    "Boston Crusaders"
+   ],
+   [
+    "8:56 PM",
+    "Blue Devils"
+   ],
+   [
+    "9:21 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "Navy-Marine Corps Memorial Stadium does have a Clear Bag Policy. More detailed information regarding bags and stadium policies can be found here . All bags are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep all items to a minimum.",
+  "_seen": "2026-12-31"
+ },
+ {
   "url": "https://www.dci.org/events/2026-dci-huntington/",
   "name": "DCI Huntington",
   "location": "Huntington, WV",
@@ -4478,6 +4547,85 @@
     "Scores Announced"
    ]
   ],
+  "_seen": "2026-12-31"
+ },
+ {
+  "url": "https://www.dci.org/events/2026-the-marion-open/",
+  "name": "The Marion Open",
+  "location": "Marion, OH",
+  "date_display": "July 30, 2026",
+  "date": "2026-07-30",
+  "lineup": [
+   "Cincinnati Tradition",
+   "Memphis Blues",
+   "Heat Wave",
+   "Raiders",
+   "Colt Cadets",
+   "Les Stentors",
+   "River City Rhythm",
+   "7th Regiment",
+   "Gold",
+   "The Battalion"
+  ],
+  "schedule": [
+   [
+    "6:00 PM",
+    "Gates Open"
+   ],
+   [
+    "7:00 PM",
+    "Welcome & National Anthem"
+   ],
+   [
+    "7:10 PM",
+    "Cincinnati Tradition"
+   ],
+   [
+    "7:27 PM",
+    "Memphis Blues"
+   ],
+   [
+    "7:44 PM",
+    "Heat Wave"
+   ],
+   [
+    "8:01 PM",
+    "Raiders"
+   ],
+   [
+    "8:18 PM",
+    "Colt Cadets"
+   ],
+   [
+    "8:35 PM",
+    "Intermission"
+   ],
+   [
+    "8:52 PM",
+    "Les Stentors"
+   ],
+   [
+    "9:09 PM",
+    "River City Rhythm"
+   ],
+   [
+    "9:26 PM",
+    "7th Regiment"
+   ],
+   [
+    "9:43 PM",
+    "Gold"
+   ],
+   [
+    "10:00 PM",
+    "The Battalion"
+   ],
+   [
+    "10:25 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "Marion Harding Football Stadium does not have a clear bag policy. However, all bags are subject to search by event staff and security. For security and efficiency, please keep all bags and items to a minimum. This event is in partnership with The Marion Arts Legacy Alliance, Inc. Instagram: @malaohio Facebook: The Marion Arts Legacy Alliance, Inc.",
   "_seen": "2026-12-31"
  },
  {
@@ -4733,6 +4881,71 @@
   "_seen": "2026-12-31"
  },
  {
+  "url": "https://www.dci.org/events/2026-dci-pittsburgh/",
+  "name": "DCI Pittsburgh",
+  "location": "Pittsburgh, PA",
+  "date_display": "August 1, 2026",
+  "date": "2026-08-01",
+  "lineup": [
+   "Sonus Brass Theater",
+   "Columbus Saints",
+   "White Sabers",
+   "Rogues Hollow Regiment",
+   "Hurricanes",
+   "Bushwackers",
+   "Music City",
+   "Spirit of Atlanta"
+  ],
+  "schedule": [
+   [
+    "6:00 PM",
+    "Gates Open"
+   ],
+   [
+    "7:30 PM",
+    "Welcome"
+   ],
+   [
+    "7:40 PM",
+    "Sonus Brass Theater"
+   ],
+   [
+    "7:52 PM",
+    "Columbus Saints"
+   ],
+   [
+    "8:09 PM",
+    "White Sabers"
+   ],
+   [
+    "8:26 PM",
+    "Rogues Hollow Regiment"
+   ],
+   [
+    "8:43 PM",
+    "Hurricanes"
+   ],
+   [
+    "9:00 PM",
+    "Bushwackers"
+   ],
+   [
+    "9:17 PM",
+    "Music City"
+   ],
+   [
+    "9:34 PM",
+    "Spirit of Atlanta"
+   ],
+   [
+    "9:59 PM",
+    "Scores Announced"
+   ]
+  ],
+  "bag_policy": "There is no bag policy for this event.",
+  "_seen": "2026-12-31"
+ },
+ {
   "url": "https://www.dci.org/events/2026-big-sounds-in-motion/",
   "name": "Big Sounds in Motion",
   "location": "Downingtown, PA",
@@ -4972,119 +5185,6 @@
    ]
   ],
   "bag_policy": "There is no bag policy for this event. Pet/Animal Policy: Welcome Stadium enforces a strict no pet policy, with the exception of service animals.",
-  "_seen": "2026-12-31"
- },
- {
-  "url": "https://www.dci.org/events/2026-innovations-in-brass/",
-  "name": "Innovations In Brass",
-  "location": "Akron, OH",
-  "date_display": "August 3, 2026",
-  "date": "2026-08-03",
-  "lineup": [
-   "The Blue Way Middle School Honor Band",
-   "Rhythm IN BLUE",
-   "EN-CORPS by EN-RICH-MENT",
-   "Genesis",
-   "Seattle Cascades",
-   "Music City",
-   "The Academy",
-   "Crossmen",
-   "Pacific Crest",
-   "Madison Scouts",
-   "Colts",
-   "Santa Clara Vanguard",
-   "Carolina Crown",
-   "Boston Crusaders",
-   "Blue Devils",
-   "Bluecoats"
-  ],
-  "schedule": [
-   [
-    "4:30 PM",
-    "Gates Open"
-   ],
-   [
-    "6:00 PM",
-    "Welcome"
-   ],
-   [
-    "6:10 PM",
-    "The Blue Way Middle School Honor Band"
-   ],
-   [
-    "6:20 PM",
-    "Rhythm IN BLUE"
-   ],
-   [
-    "6:30 PM",
-    "EN-CORPS by EN-RICH-MENT"
-   ],
-   [
-    "6:42 PM",
-    "Genesis"
-   ],
-   [
-    "6:59 PM",
-    "Seattle Cascades"
-   ],
-   [
-    "7:16 PM",
-    "Music City"
-   ],
-   [
-    "7:33 PM",
-    "The Academy"
-   ],
-   [
-    "7:50 PM",
-    "Crossmen"
-   ],
-   [
-    "8:07 PM",
-    "Intermission"
-   ],
-   [
-    "8:24 PM",
-    "Pacific Crest"
-   ],
-   [
-    "8:41 PM",
-    "Madison Scouts"
-   ],
-   [
-    "8:58 PM",
-    "Colts"
-   ],
-   [
-    "9:15 PM",
-    "Santa Clara Vanguard"
-   ],
-   [
-    "9:32 PM",
-    "Carolina Crown"
-   ],
-   [
-    "9:49 PM",
-    "Boston Crusaders"
-   ],
-   [
-    "10:06 PM",
-    "Blue Devils"
-   ],
-   [
-    "10:23 PM",
-    "Bluecoats"
-   ],
-   [
-    "10:40 PM",
-    "Encore - Bluecoats - Canton, OH"
-   ],
-   [
-    "10:48 PM",
-    "Scores Announced"
-   ]
-  ],
-  "bag_policy": "There will be a clear bag policy in effect. More information can be found here .",
   "_seen": "2026-12-31"
  },
  {
