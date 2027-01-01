@@ -50,6 +50,23 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-crownbeat/",
+  "name": "CrownBEAT",
+  "location": "Columbia, SC",
+  "date_display": "July 10, 2027",
+  "date": "2027-07-10",
+  "lineup": [
+   "Atlanta CV",
+   "Carolina Crown",
+   "Fusion Core",
+   "Les Stentors",
+   "Music City",
+   "Spartans",
+   "Spirit of Atlanta"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-celebration-in-brass/",
   "name": "Celebration in Brass",
   "location": "Des Moines, IA",
