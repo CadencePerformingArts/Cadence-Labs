@@ -102,6 +102,24 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-dci-little-rock/",
+  "name": "DCI Little Rock",
+  "location": "Little Rock, AR",
+  "date_display": "July 17, 2027",
+  "date": "2027-07-17",
+  "lineup": [
+   "Carolina Crown",
+   "Les Stentors",
+   "Music City",
+   "Santa Clara Vanguard",
+   "Sky Ryders",
+   "Spartans",
+   "Spirit of Atlanta",
+   "Zephyrus"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-brass-impact/",
   "name": "Brass Impact",
   "location": "Olathe, KS",
@@ -154,6 +172,23 @@
    "The Cavaliers",
    "Troopers",
    "Zephyrus"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-hutchinson/",
+  "name": "DCI Hutchinson",
+  "location": "Hutchinson, KS",
+  "date_display": "July 20, 2027",
+  "date": "2027-07-20",
+  "lineup": [
+   "Crossmen",
+   "Les Stentors",
+   "Madison Scouts",
+   "Music City",
+   "Sky Ryders",
+   "Spartans",
+   "Spirit of Atlanta"
   ],
   "_seen": "2027-01-01"
  },
@@ -254,6 +289,25 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-dci-mckinney/",
+  "name": "DCI McKinney",
+  "location": "McKinney, TX",
+  "date_display": "July 26, 2027",
+  "date": "2027-07-26",
+  "lineup": [
+   "Blue Stars",
+   "Carolina Crown",
+   "Crossmen",
+   "Guardians",
+   "Music City",
+   "Phantom Regiment",
+   "Spirit of Atlanta",
+   "The Cavaliers",
+   "Troopers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-dci-birmingham/",
   "name": "DCI Birmingham",
   "location": "Birmingham, AL",
@@ -279,6 +333,45 @@
   "lineup": [
    "Raiders",
    "White Sabers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-middle-tennessee/",
+  "name": "DCI Middle Tennessee",
+  "location": "Middle, TN",
+  "date_display": "July 30, 2027",
+  "date": "2027-07-30",
+  "lineup": [
+   "Blue Devils",
+   "Blue Stars",
+   "Bluecoats",
+   "Carolina Crown",
+   "Colts",
+   "Music City",
+   "Spirit of Atlanta"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-midwestern-championship/",
+  "name": "DCI Midwestern Championship",
+  "date_display": "July 31, 2027",
+  "date": "2027-07-31",
+  "lineup": [
+   "Boston Crusaders",
+   "Columbians",
+   "Gold",
+   "Govenaires",
+   "Madison Scouts",
+   "MBI",
+   "Pacific Crest",
+   "Phantom Regiment",
+   "River City Rhythm",
+   "Santa Clara Vanguard",
+   "Seattle Cascades",
+   "The Battalion",
+   "The Cavaliers"
   ],
   "_seen": "2027-01-01"
  },
@@ -400,6 +493,27 @@
    "Music City",
    "Reading Buccaneers",
    "Sunrisers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-kentucky/",
+  "name": "DCI Kentucky",
+  "location": "TBA, KY",
+  "date_display": "August 9, 2027",
+  "date": "2027-08-09",
+  "lineup": [
+   "Atlanta CV",
+   "Blue Knights",
+   "Cincinnati Tradition",
+   "Heat Wave",
+   "Hurricanes",
+   "Impulse",
+   "Mandarins",
+   "Phantom Regiment",
+   "Spirit of Atlanta",
+   "The Cavaliers",
+   "Troopers"
   ],
   "_seen": "2027-01-01"
  },
