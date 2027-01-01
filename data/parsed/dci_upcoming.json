@@ -67,6 +67,24 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-corps-encore/",
+  "name": "Corps Encore",
+  "location": "Ogden, UT",
+  "date_display": "July 15, 2027",
+  "date": "2027-07-15",
+  "lineup": [
+   "Blue Knights",
+   "Gems",
+   "Mandarins",
+   "Pacific Crest",
+   "Seattle Cascades",
+   "The Academy",
+   "The Battalion",
+   "Troopers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-brass-impact/",
   "name": "Brass Impact",
   "location": "Olathe, KS",
