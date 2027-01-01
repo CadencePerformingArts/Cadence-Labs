@@ -303,6 +303,26 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-dci-huntington/",
+  "name": "DCI Huntington",
+  "location": "Huntington, WV",
+  "date_display": "August 4, 2027",
+  "date": "2027-08-04",
+  "lineup": [
+   "Columbians",
+   "Crossmen",
+   "Les Stentors",
+   "Madison Scouts",
+   "Memphis Blues",
+   "Music City",
+   "Phantom Regiment",
+   "River City Rhythm",
+   "The Battalion",
+   "The Cavaliers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-dci-east-coast-showcase/",
   "name": "DCI East Coast Showcase",
   "location": "Lawrence, MA",
