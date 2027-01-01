@@ -178,6 +178,45 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-dci-denton/",
+  "name": "DCI Denton",
+  "location": "Denton, TX",
+  "date_display": "July 22, 2027",
+  "date": "2027-07-22",
+  "lineup": [
+   "Bluecoats",
+   "Boston Crusaders",
+   "Carolina Crown",
+   "Crossmen",
+   "Pacific Crest",
+   "Phantom Regiment",
+   "Santa Clara Vanguard",
+   "Troopers",
+   "Zephyrus"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-houston/",
+  "name": "DCI Houston",
+  "location": "Houston, TX",
+  "date_display": "July 23, 2027",
+  "date": "2027-07-23",
+  "lineup": [
+   "Blue Devils",
+   "Blue Knights",
+   "Blue Stars",
+   "Bluecoats",
+   "Boston Crusaders",
+   "Carolina Crown",
+   "Crossmen",
+   "Music City",
+   "The Academy",
+   "The Cavaliers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-bushwackers-invitational/",
   "name": "Bushwackers Invitational",
   "location": "Mt. Olive, NJ",
@@ -261,6 +300,70 @@
    "Seattle Cascades",
    "Spartans"
   ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-east-coast-showcase/",
+  "name": "DCI East Coast Showcase",
+  "location": "Lawrence, MA",
+  "date_display": "August 5, 2027",
+  "date": "2027-08-05",
+  "lineup": [
+   "7th Regiment",
+   "Boston Crusaders",
+   "Mandarins",
+   "Pacific Crest",
+   "Santa Clara Vanguard",
+   "Seattle Cascades",
+   "Spartans"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-eastern-classic-2/",
+  "name": "DCI Eastern Classic",
+  "location": "Allentown, PA",
+  "date_display": "August 6, 2027",
+  "date": "2027-08-06",
+  "lineup": [
+   "Blue Devils",
+   "Blue Knights",
+   "Blue Stars",
+   "Bluecoats",
+   "Bushwackers",
+   "Gold",
+   "Hawthorne Caballeros",
+   "Music City",
+   "Reading Buccaneers",
+   "Spirit of Atlanta",
+   "The Academy",
+   "Troopers"
+  ],
+  "bag_policy": "⛔ Stadium Security and Bag Policy The J. Birney Crum Stadium will enforce security policies including the use of metal detectors and prohibited items. There is no bag policy for this event. All gabs are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep bags small and items to a minimum.",
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-eastern-classic/",
+  "name": "DCI Eastern Classic",
+  "location": "Allentown, PA",
+  "date_display": "August 7, 2027",
+  "date": "2027-08-07",
+  "lineup": [
+   "Boston Crusaders",
+   "Carolina Crown",
+   "Colts",
+   "Crossmen",
+   "Madison Scouts",
+   "Mandarins",
+   "Pacific Crest",
+   "Phantom Regiment",
+   "Santa Clara Vanguard",
+   "Seattle Cascades",
+   "Spartans",
+   "The Battalion",
+   "The Cavaliers"
+  ],
+  "bag_policy": "⛔ Stadium Security and Bag Policy The J. Birney Crum Stadium will enforce security policies including the use of metal detectors and prohibited items. There is no bag policy for this event. All gabs are subject to search by event staff and security. For security and efficiency, all attendees are encouraged to keep bags small and items to a minimum.",
   "_seen": "2027-01-01"
  },
  {
