@@ -117,6 +117,23 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-the-beanpot/",
+  "name": "The Beanpot",
+  "location": "Quincy, MA",
+  "date_display": "July 3, 2027",
+  "date": "2027-07-03",
+  "lineup": [
+   "7th Regiment",
+   "Boston Crusaders",
+   "Carolina Crown",
+   "Music City",
+   "Raiders",
+   "Spartans",
+   "Spirit of Atlanta"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-dci-western-michigan/",
   "name": "DCI Western Michigan",
   "location": "Allendale, MI",
@@ -128,6 +145,22 @@
    "Colts",
    "Eclipse",
    "Northern Lights",
+   "The Cavaliers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-tba-central-ohio/",
+  "name": "TBA Central Ohio",
+  "location": "Central, OH",
+  "date_display": "July 7, 2027",
+  "date": "2027-07-07",
+  "lineup": [
+   "Blue Stars",
+   "Bluecoats",
+   "Carolina Crown",
+   "Music City",
+   "Spirit of Atlanta",
    "The Cavaliers"
   ],
   "_seen": "2027-01-01"
@@ -201,6 +234,28 @@
    "Seattle Cascades",
    "The Battalion",
    "Troopers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-western-corps-connection/",
+  "name": "Western Corps Connection",
+  "location": "Walnut, CA",
+  "date_display": "July 9, 2027",
+  "date": "2027-07-09",
+  "lineup": [
+   "Blue Devils",
+   "Blue Devils B",
+   "Blue Devils C",
+   "Gold",
+   "Golden Empire",
+   "Impulse",
+   "Mandarins",
+   "Pacific Crest",
+   "Phantom Regiment",
+   "Santa Clara Vanguard",
+   "The Academy",
+   "Vanguard Cadets"
   ],
   "_seen": "2027-01-01"
  },
@@ -312,6 +367,21 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-so-cal-classic-open-class-pacific-championship-finals/",
+  "name": "So Cal Classic: Open Class Pacific Championship Finals",
+  "location": "Buena Park, CA",
+  "date_display": "July 11, 2027",
+  "date": "2027-07-11",
+  "lineup": [
+   "Blue Devils B",
+   "Blue Devils C",
+   "Golden Empire",
+   "Impulse",
+   "Vanguard Cadets"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-drums-across-the-desert/",
   "name": "Drums Across the Desert",
   "location": "Mesa, AZ",
@@ -340,6 +410,23 @@
    "Seattle Cascades",
    "The Battalion",
    "Troopers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-the-kiwanis-thunder-of-drums/",
+  "name": "The Kiwanis Thunder of Drums",
+  "location": "Mankato, MN",
+  "date_display": "July 12, 2027",
+  "date": "2027-07-12",
+  "lineup": [
+   "Bluecoats",
+   "Colt Cadets",
+   "Govenaires",
+   "Madison Scouts",
+   "MBI",
+   "River City Rhythm",
+   "The Cavaliers"
   ],
   "_seen": "2027-01-01"
  },
@@ -467,6 +554,42 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-the-buccaneer-classic/",
+  "name": "The Buccaneer Classic",
+  "location": "TBA, PA",
+  "date_display": "July 17, 2027",
+  "date": "2027-07-17",
+  "lineup": [
+   "Bushwackers",
+   "Cincinnati Tradition",
+   "Hawthorne Caballeros",
+   "Raiders",
+   "Reading Buccaneers",
+   "Rogues Hollow Regiment",
+   "White Sabers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-the-whitewater-classic/",
+  "name": "The Whitewater Classic",
+  "location": "Whitewater, WI",
+  "date_display": "July 17, 2027",
+  "date": "2027-07-17",
+  "lineup": [
+   "Blue Stars",
+   "Colt Cadets",
+   "Colts",
+   "Crossmen",
+   "Govenaires",
+   "Madison Scouts",
+   "Northern Lights",
+   "River City Rhythm",
+   "The Cavaliers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-brass-impact/",
   "name": "Brass Impact",
   "location": "Olathe, KS",
@@ -481,6 +604,24 @@
    "Sky Ryders",
    "The Cavaliers",
    "Troopers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-west-texas-drums/",
+  "name": "West Texas Drums",
+  "location": "Canyon, TX",
+  "date_display": "July 19, 2027",
+  "date": "2027-07-19",
+  "lineup": [
+   "Arsenal",
+   "Blue Knights",
+   "Bluecoats",
+   "Gold",
+   "Mandarins",
+   "Pacific Crest",
+   "Seattle Cascades",
+   "The Academy"
   ],
   "_seen": "2027-01-01"
  },
@@ -952,6 +1093,25 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-summer-music-games-in-cincinnati/",
+  "name": "Summer Music Games in Cincinnati",
+  "location": "Cincinnati, OH",
+  "date_display": "August 3, 2027",
+  "date": "2027-08-03",
+  "lineup": [
+   "Cincinnati Tradition",
+   "Colt Cadets",
+   "Columbus Saints",
+   "Crossmen",
+   "Gold",
+   "Madison Scouts",
+   "Phantom Regiment",
+   "The Cavaliers",
+   "Troopers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-dci-huntington/",
   "name": "DCI Huntington",
   "location": "Huntington, WV",
@@ -972,6 +1132,21 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-tba-southeast/",
+  "name": "TBA Southeast",
+  "date_display": "August 4, 2027",
+  "date": "2027-08-04",
+  "lineup": [
+   "Blue Stars",
+   "Carolina Crown",
+   "Heat Wave",
+   "Raiders",
+   "Spirit of Atlanta",
+   "The Academy"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-dci-east-coast-showcase/",
   "name": "DCI East Coast Showcase",
   "location": "Lawrence, MA",
@@ -985,6 +1160,24 @@
    "Santa Clara Vanguard",
    "Seattle Cascades",
    "Spartans"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-the-marion-open/",
+  "name": "The Marion Open",
+  "location": "Marion, OH",
+  "date_display": "August 5, 2027",
+  "date": "2027-08-05",
+  "lineup": [
+   "Colt Cadets",
+   "Columbians",
+   "Eclipse",
+   "Heat Wave",
+   "Les Stentors",
+   "Memphis Blues",
+   "Raiders",
+   "River City Rhythm"
   ],
   "_seen": "2027-01-01"
  },
@@ -1057,6 +1250,25 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-tba-midwest-open-class/",
+  "name": "TBA Midwest Open Class",
+  "date_display": "August 7, 2027",
+  "date": "2027-08-07",
+  "lineup": [
+   "Colt Cadets",
+   "Columbians",
+   "Eclipse",
+   "Heat Wave",
+   "Impulse",
+   "Les Stentors",
+   "Memphis Blues",
+   "Northern Lights",
+   "Raiders",
+   "River City Rhythm"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-big-sounds-in-motion/",
   "name": "Big Sounds in Motion",
   "location": "Downingtown, PA",
@@ -1116,6 +1328,26 @@
    "Rogues Hollow Regiment",
    "Santa Clara Vanguard",
    "The Blue Way Middle School Honor Band"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-tba-midwest/",
+  "name": "TBA Midwest",
+  "date_display": "August 9, 2027",
+  "date": "2027-08-09",
+  "lineup": [
+   "Columbians",
+   "Crossmen",
+   "Gold",
+   "Memphis Blues",
+   "Music City",
+   "Pacific Crest",
+   "River City Rhythm",
+   "Seattle Cascades",
+   "Spartans",
+   "The Academy",
+   "The Battalion"
   ],
   "_seen": "2027-01-01"
  },
@@ -1228,6 +1460,15 @@
  {
   "url": "https://www.dci.org/events/2027-dci-world-championship-finals/",
   "name": "DCI World Championship Finals",
+  "location": "Indianapolis, IN",
+  "date_display": "August 14, 2027",
+  "date": "2027-08-14",
+  "lineup": [],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-soundsport-international-music-food-festival/",
+  "name": "SoundSport International Music & Food Festival",
   "location": "Indianapolis, IN",
   "date_display": "August 14, 2027",
   "date": "2027-08-14",
