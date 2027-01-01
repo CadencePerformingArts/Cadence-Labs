@@ -120,6 +120,64 @@
   "_seen": "2027-01-01"
  },
  {
+  "url": "https://www.dci.org/events/2027-dci-abilene/",
+  "name": "DCI Abilene",
+  "location": "Abilene, TX",
+  "date_display": "July 20, 2027",
+  "date": "2027-07-20",
+  "lineup": [
+   "Arsenal",
+   "Blue Knights",
+   "Gold",
+   "Guardians",
+   "Mandarins",
+   "Pacific Crest",
+   "Seattle Cascades",
+   "The Academy"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-broken-arrow/",
+  "name": "DCI Broken Arrow",
+  "location": "Broken Arrow, OK",
+  "date_display": "July 20, 2027",
+  "date": "2027-07-20",
+  "lineup": [
+   "Blue Devils",
+   "Blue Stars",
+   "Bluecoats",
+   "Boston Crusaders",
+   "Carolina Crown",
+   "Phantom Regiment",
+   "Santa Clara Vanguard",
+   "The Cavaliers",
+   "Troopers",
+   "Zephyrus"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-austin/",
+  "name": "DCI Austin",
+  "location": "Austin, TX",
+  "date_display": "July 22, 2027",
+  "date": "2027-07-22",
+  "lineup": [
+   "Arsenal",
+   "Blue Knights",
+   "Colts",
+   "Gold",
+   "Guardians",
+   "Madison Scouts",
+   "Mandarins",
+   "Sky Ryders",
+   "Spartans",
+   "Spirit of Atlanta"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
   "url": "https://www.dci.org/events/2027-bushwackers-invitational/",
   "name": "Bushwackers Invitational",
   "location": "Mt. Olive, NJ",
@@ -132,6 +190,76 @@
    "Reading Buccaneers",
    "Sunrisers",
    "White Sabers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-dallas/",
+  "name": "DCI Dallas",
+  "location": "Bedford, TX",
+  "date_display": "July 25, 2027",
+  "date": "2027-07-25",
+  "lineup": [
+   "Arsenal",
+   "Colts",
+   "Gold",
+   "Guardians",
+   "Madison Scouts",
+   "Mandarins",
+   "Seattle Cascades",
+   "Sky Ryders",
+   "Spartans",
+   "The Academy",
+   "Zephyrus"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-birmingham/",
+  "name": "DCI Birmingham",
+  "location": "Birmingham, AL",
+  "date_display": "July 30, 2027",
+  "date": "2027-07-30",
+  "lineup": [
+   "Atlanta CV",
+   "Blue Knights",
+   "Fusion Core",
+   "Mandarins",
+   "Memphis Blues",
+   "Spartans",
+   "Troopers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-corning/",
+  "name": "DCI Corning",
+  "location": "Corning, NY",
+  "date_display": "July 30, 2027",
+  "date": "2027-07-30",
+  "lineup": [
+   "Raiders",
+   "White Sabers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-annapolis/",
+  "name": "DCI Annapolis",
+  "location": "Annapolis, MD",
+  "date_display": "August 3, 2027",
+  "date": "2027-08-03",
+  "lineup": [
+   "Blue Devils",
+   "Blue Knights",
+   "Bluecoats",
+   "Boston Crusaders",
+   "Colts",
+   "Pacific Crest",
+   "Raiders",
+   "Santa Clara Vanguard",
+   "Seattle Cascades",
+   "Spartans"
   ],
   "_seen": "2027-01-01"
  },
@@ -150,6 +278,39 @@
    "Reading Buccaneers",
    "Sunrisers"
   ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-all-age-class-world-championship-prelims/",
+  "name": "DCI All-Age Class World Championship Prelims",
+  "location": "Indianapolis, IN",
+  "date_display": "August 13, 2027",
+  "date": "2027-08-13",
+  "lineup": [
+   "Atlanta CV",
+   "Bushwackers",
+   "Cincinnati Tradition",
+   "Columbus Saints",
+   "Fusion Core",
+   "Govenaires",
+   "Hawthorne Caballeros",
+   "Hurricanes",
+   "MBI",
+   "Northern Lights",
+   "Reading Buccaneers",
+   "Rogues Hollow Regiment",
+   "Sunrisers",
+   "White Sabers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-dci-all-age-class-world-championship-finals/",
+  "name": "DCI All-Age Class World Championship Finals",
+  "location": "Indianapolis, IN",
+  "date_display": "August 14, 2027",
+  "date": "2027-08-14",
+  "lineup": [],
   "_seen": "2027-01-01"
  }
 ]
