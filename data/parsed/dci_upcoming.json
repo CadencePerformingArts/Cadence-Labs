@@ -14,5 +14,107 @@
    "Sunrisers"
   ],
   "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-bluecoats-opening-night-community-celebration/",
+  "name": "Bluecoats Opening Night Community Celebration",
+  "location": "Alliance, OH",
+  "date_display": "July 3, 2027",
+  "date": "2027-07-03",
+  "lineup": [
+   "Bluecoats Alumni Legacy Arc",
+   "Cincinnati Tradition",
+   "EN-CORPS by EN-RICH-MENT",
+   "Rhythm IN BLUE",
+   "The Blue Way Summer Arts Camp",
+   "The Bluecoats"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-cavalcade-of-brass/",
+  "name": "Cavalcade of Brass",
+  "location": "Lisle, IL",
+  "date_display": "July 9, 2027",
+  "date": "2027-07-09",
+  "lineup": [
+   "Bluecoats",
+   "Colt Cadets",
+   "Colts",
+   "Eclipse",
+   "Madison Scouts",
+   "Northern Lights",
+   "River City Rhythm",
+   "The Cavaliers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-celebration-in-brass/",
+  "name": "Celebration in Brass",
+  "location": "Des Moines, IA",
+  "date_display": "July 15, 2027",
+  "date": "2027-07-15",
+  "lineup": [
+   "Blue Stars",
+   "Colt Cadets",
+   "Colts",
+   "Crossmen",
+   "Madison Scouts",
+   "River City Rhythm",
+   "The Cavaliers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-brass-impact/",
+  "name": "Brass Impact",
+  "location": "Olathe, KS",
+  "date_display": "July 19, 2027",
+  "date": "2027-07-19",
+  "lineup": [
+   "Blue Stars",
+   "Colt Cadets",
+   "Colts",
+   "Crossmen",
+   "Madison Scouts",
+   "Sky Ryders",
+   "The Cavaliers",
+   "Troopers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-bushwackers-invitational/",
+  "name": "Bushwackers Invitational",
+  "location": "Mt. Olive, NJ",
+  "date_display": "July 24, 2027",
+  "date": "2027-07-24",
+  "lineup": [
+   "Bushwackers",
+   "Hawthorne Caballeros",
+   "Hurricanes",
+   "Reading Buccaneers",
+   "Sunrisers",
+   "White Sabers"
+  ],
+  "_seen": "2027-01-01"
+ },
+ {
+  "url": "https://www.dci.org/events/2027-big-sounds-in-motion/",
+  "name": "Big Sounds in Motion",
+  "location": "Downingtown, PA",
+  "date_display": "August 8, 2027",
+  "date": "2027-08-08",
+  "lineup": [
+   "Boston Crusaders",
+   "Carolina Crown",
+   "Colts",
+   "Hawthorne Caballeros",
+   "Music City",
+   "Reading Buccaneers",
+   "Sunrisers"
+  ],
+  "_seen": "2027-01-01"
  }
 ]
