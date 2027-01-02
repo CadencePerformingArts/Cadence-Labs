@@ -1,9 +1,9 @@
-mode=update started=2027-01-02 12:34:53 UTC
-dci.org current season: OK (4s)
+mode=update started=2027-01-02 12:47:01 UTC
+dci.org current season: OK (3s)
 drum-corps.net fill: OK (1s)
-downbeat fallback fill: OK (1s)
-compsuite captions: OK (2s)
+downbeat fallback fill: OK (2s)
+compsuite captions: OK (1s)
 upcoming events: OK (3s)
 dci news: OK (0s)
-build site data: OK (4s)
-finished=2027-01-02 12:35:08 UTC
+build site data: OK (3s)
+finished=2027-01-02 12:47:14 UTC
